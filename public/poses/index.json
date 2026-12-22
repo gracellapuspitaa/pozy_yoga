@@ -1,0 +1,52 @@
+[
+  {
+    "id": "tadasana",
+    "name": "Tadasana",
+    "stageCount": 5
+  },
+  {
+    "id": "vajrasana",
+    "name": "Vajrasana",
+    "stageCount": 2
+  },
+  {
+    "id": "kati-chakrasana",
+    "name": "Kati Chakrasana",
+    "stageCount": 4
+  },
+  {
+    "id": "ardhakati-chakrasana",
+    "name": "Ardhakati Chakrasana",
+    "stageCount": 5
+  },
+  {
+    "id": "marjariasana",
+    "name": "Marjariasana",
+    "stageCount": 4
+  },
+  {
+    "id": "bhujangasana",
+    "name": "Bhujangasana",
+    "stageCount": 3
+  },
+  {
+    "id": "parvatasana",
+    "name": "Parvatasana",
+    "stageCount": 4
+  },
+  {
+    "id": "viparita-karani",
+    "name": "Viparita Karani",
+    "stageCount": 2
+  },
+  {
+    "id": "anantasana",
+    "name": "Anantasana",
+    "stageCount": 4
+  },
+  {
+    "id": "sarvangasana",
+    "name": "Sarvangasana",
+    "stageCount": 2
+  }
+]

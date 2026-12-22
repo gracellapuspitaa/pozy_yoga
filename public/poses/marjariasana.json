@@ -1,0 +1,649 @@
+{
+  "schemaVersion": 1,
+  "asanaId": "marjariasana",
+  "name": "Marjariasana",
+  "cameraView": "back-right",
+  "minVisibility": 0.6,
+  "steps": [
+    {
+      "id": "step-1",
+      "label": "Posisi bertumpu",
+      "instruction": "Bertumpu pada kedua tangan dan lutut dengan badan menghadap lantai.",
+      "datasetStep": 1,
+      "illustrationId": "marjariasana-step-1",
+      "cameraView": "back-left",
+      "holdMs": 3000,
+      "features": [
+        {
+          "id": "required-left-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            23,
+            25,
+            27
+          ],
+          "tolerance": 6.6000000000000005,
+          "feedbackBelow": "Sesuaikan posisi. Bertumpu pada kedua tangan dan lutut dengan badan menghadap lantai.",
+          "feedbackAbove": "Sesuaikan posisi. Bertumpu pada kedua tangan dan lutut dengan badan menghadap lantai."
+        },
+        {
+          "id": "required-left-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            23,
+            25
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Bertumpu pada kedua tangan dan lutut dengan badan menghadap lantai.",
+          "feedbackAbove": "Sesuaikan posisi. Bertumpu pada kedua tangan dan lutut dengan badan menghadap lantai."
+        },
+        {
+          "id": "required-left-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 10.2,
+          "feedbackBelow": "Sesuaikan posisi. Bertumpu pada kedua tangan dan lutut dengan badan menghadap lantai.",
+          "feedbackAbove": "Sesuaikan posisi. Bertumpu pada kedua tangan dan lutut dengan badan menghadap lantai."
+        },
+        {
+          "id": "required-left-neck",
+          "type": "angleDegrees",
+          "landmarks": [
+            7,
+            11,
+            23
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Bertumpu pada kedua tangan dan lutut dengan badan menghadap lantai.",
+          "feedbackAbove": "Sesuaikan posisi. Bertumpu pada kedua tangan dan lutut dengan badan menghadap lantai."
+        },
+        {
+          "id": "required-left-hand-knee",
+          "type": "distanceRatio",
+          "landmarks": [
+            15,
+            25
+          ],
+          "scaleLandmarks": [
+            11,
+            23
+          ],
+          "tolerance": 0.25,
+          "feedbackBelow": "Sesuaikan posisi. Bertumpu pada kedua tangan dan lutut dengan badan menghadap lantai.",
+          "feedbackAbove": "Sesuaikan posisi. Bertumpu pada kedua tangan dan lutut dengan badan menghadap lantai."
+        },
+        {
+          "id": "required-left-head-pitch",
+          "type": "angleDegrees",
+          "landmarks": [
+            0,
+            7,
+            11
+          ],
+          "tolerance": 7.700000000000001,
+          "feedbackBelow": "Sesuaikan posisi. Bertumpu pada kedua tangan dan lutut dengan badan menghadap lantai.",
+          "feedbackAbove": "Sesuaikan posisi. Bertumpu pada kedua tangan dan lutut dengan badan menghadap lantai."
+        }
+      ],
+      "templates": [
+        [
+          71.864,
+          109.8721,
+          77.7029,
+          135.9,
+          1.391,
+          134.4154
+        ],
+        [
+          66.4645,
+          107.9301,
+          77.6186,
+          120.3198,
+          1.3088,
+          147.7503
+        ],
+        [
+          67.9316,
+          108.7881,
+          77.1738,
+          129.0333,
+          1.33,
+          140.267
+        ],
+        [
+          72.3953,
+          108.1581,
+          79.4869,
+          137.2817,
+          1.3406,
+          130.2667
+        ]
+      ]
+    },
+    {
+      "id": "step-2",
+      "label": "Badan memanjang",
+      "instruction": "Pertahankan tumpuan pada tangan dan lutut, lalu panjangkan punggung.",
+      "datasetStep": 2,
+      "illustrationId": "marjariasana-step-2",
+      "cameraView": "back-right",
+      "holdMs": 5000,
+      "features": [
+        {
+          "id": "required-right-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            24,
+            26,
+            28
+          ],
+          "tolerance": 10.2,
+          "feedbackBelow": "Sesuaikan posisi. Pertahankan tumpuan pada tangan dan lutut, lalu panjangkan punggung.",
+          "feedbackAbove": "Sesuaikan posisi. Pertahankan tumpuan pada tangan dan lutut, lalu panjangkan punggung."
+        },
+        {
+          "id": "required-right-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            24,
+            26
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Pertahankan tumpuan pada tangan dan lutut, lalu panjangkan punggung.",
+          "feedbackAbove": "Sesuaikan posisi. Pertahankan tumpuan pada tangan dan lutut, lalu panjangkan punggung."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Pertahankan tumpuan pada tangan dan lutut, lalu panjangkan punggung.",
+          "feedbackAbove": "Sesuaikan posisi. Pertahankan tumpuan pada tangan dan lutut, lalu panjangkan punggung."
+        },
+        {
+          "id": "required-right-neck",
+          "type": "angleDegrees",
+          "landmarks": [
+            8,
+            12,
+            24
+          ],
+          "tolerance": 8.399999999999999,
+          "feedbackBelow": "Sesuaikan posisi. Pertahankan tumpuan pada tangan dan lutut, lalu panjangkan punggung.",
+          "feedbackAbove": "Sesuaikan posisi. Pertahankan tumpuan pada tangan dan lutut, lalu panjangkan punggung."
+        },
+        {
+          "id": "required-right-hand-knee",
+          "type": "distanceRatio",
+          "landmarks": [
+            16,
+            26
+          ],
+          "scaleLandmarks": [
+            12,
+            24
+          ],
+          "tolerance": 0.25,
+          "feedbackBelow": "Sesuaikan posisi. Pertahankan tumpuan pada tangan dan lutut, lalu panjangkan punggung.",
+          "feedbackAbove": "Sesuaikan posisi. Pertahankan tumpuan pada tangan dan lutut, lalu panjangkan punggung."
+        },
+        {
+          "id": "required-right-head-pitch",
+          "type": "angleDegrees",
+          "landmarks": [
+            0,
+            8,
+            12
+          ],
+          "tolerance": 28.0,
+          "feedbackBelow": "Sesuaikan posisi. Pertahankan tumpuan pada tangan dan lutut, lalu panjangkan punggung.",
+          "feedbackAbove": "Sesuaikan posisi. Pertahankan tumpuan pada tangan dan lutut, lalu panjangkan punggung."
+        },
+        {
+          "id": "right-body-extension",
+          "type": "distanceRatio",
+          "landmarks": [
+            12,
+            28
+          ],
+          "scaleLandmarks": [
+            12,
+            24
+          ],
+          "tolerance": 0.36,
+          "feedbackBelow": "Sesuaikan posisi badan dan kaki kanan sesuai posisi tahap ini.",
+          "feedbackAbove": "Sesuaikan posisi badan dan kaki kanan sesuai posisi tahap ini."
+        },
+        {
+          "id": "right-wrist-hip",
+          "type": "distanceRatio",
+          "landmarks": [
+            16,
+            24
+          ],
+          "scaleLandmarks": [
+            12,
+            24
+          ],
+          "tolerance": 0.132,
+          "feedbackBelow": "Sesuaikan posisi tangan kanan sesuai posisi tahap ini.",
+          "feedbackAbove": "Sesuaikan posisi tangan kanan sesuai posisi tahap ini."
+        }
+      ],
+      "templates": [
+        [
+          85.2788,
+          104.8605,
+          62.8772,
+          139.5227,
+          0.994,
+          123.7626,
+          2.4021,
+          1.0952
+        ],
+        [
+          101.7514,
+          110.3519,
+          81.2871,
+          135.3247,
+          1.2992,
+          134.8427,
+          2.3178,
+          1.2504
+        ],
+        [
+          91.7225,
+          101.8495,
+          79.6092,
+          124.0139,
+          1.187,
+          144.0871,
+          2.2784,
+          1.1775
+        ],
+        [
+          96.3651,
+          117.9045,
+          72.0645,
+          132.6507,
+          1.2982,
+          131.4064,
+          2.4155,
+          1.262
+        ],
+        [
+          87.9802,
+          106.6888,
+          59.8692,
+          138.9222,
+          1.0008,
+          133.9961,
+          2.2855,
+          1.1199
+        ]
+      ]
+    },
+    {
+      "id": "step-3",
+      "label": "Bulatkan punggung",
+      "instruction": "Bulatkan punggung ke atas dan tundukkan kepala sambil tetap bertumpu pada tangan dan lutut.",
+      "datasetStep": 3,
+      "illustrationId": "marjariasana-step-3",
+      "cameraView": "right-side",
+      "holdMs": 6000,
+      "features": [
+        {
+          "id": "required-right-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            24,
+            26,
+            28
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Bulatkan punggung ke atas dan tundukkan kepala sambil tetap bertumpu pada tangan dan lutut.",
+          "feedbackAbove": "Sesuaikan posisi. Bulatkan punggung ke atas dan tundukkan kepala sambil tetap bertumpu pada tangan dan lutut."
+        },
+        {
+          "id": "required-right-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            24,
+            26
+          ],
+          "tolerance": 8.399999999999999,
+          "feedbackBelow": "Sesuaikan posisi. Bulatkan punggung ke atas dan tundukkan kepala sambil tetap bertumpu pada tangan dan lutut.",
+          "feedbackAbove": "Sesuaikan posisi. Bulatkan punggung ke atas dan tundukkan kepala sambil tetap bertumpu pada tangan dan lutut."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Bulatkan punggung ke atas dan tundukkan kepala sambil tetap bertumpu pada tangan dan lutut.",
+          "feedbackAbove": "Sesuaikan posisi. Bulatkan punggung ke atas dan tundukkan kepala sambil tetap bertumpu pada tangan dan lutut."
+        },
+        {
+          "id": "required-right-neck",
+          "type": "angleDegrees",
+          "landmarks": [
+            8,
+            12,
+            24
+          ],
+          "tolerance": 8.399999999999999,
+          "feedbackBelow": "Sesuaikan posisi. Bulatkan punggung ke atas dan tundukkan kepala sambil tetap bertumpu pada tangan dan lutut.",
+          "feedbackAbove": "Sesuaikan posisi. Bulatkan punggung ke atas dan tundukkan kepala sambil tetap bertumpu pada tangan dan lutut."
+        },
+        {
+          "id": "required-right-hand-knee",
+          "type": "distanceRatio",
+          "landmarks": [
+            16,
+            26
+          ],
+          "scaleLandmarks": [
+            12,
+            24
+          ],
+          "tolerance": 0.25,
+          "feedbackBelow": "Sesuaikan posisi. Bulatkan punggung ke atas dan tundukkan kepala sambil tetap bertumpu pada tangan dan lutut.",
+          "feedbackAbove": "Sesuaikan posisi. Bulatkan punggung ke atas dan tundukkan kepala sambil tetap bertumpu pada tangan dan lutut."
+        },
+        {
+          "id": "required-right-head-pitch",
+          "type": "angleDegrees",
+          "landmarks": [
+            0,
+            8,
+            12
+          ],
+          "tolerance": 9.799999999999999,
+          "feedbackBelow": "Sesuaikan posisi. Bulatkan punggung ke atas dan tundukkan kepala sambil tetap bertumpu pada tangan dan lutut.",
+          "feedbackAbove": "Sesuaikan posisi. Bulatkan punggung ke atas dan tundukkan kepala sambil tetap bertumpu pada tangan dan lutut."
+        },
+        {
+          "id": "right-body-extension",
+          "type": "distanceRatio",
+          "landmarks": [
+            12,
+            28
+          ],
+          "scaleLandmarks": [
+            12,
+            24
+          ],
+          "tolerance": 0.21,
+          "feedbackBelow": "Sesuaikan posisi badan dan kaki kanan sesuai posisi tahap ini.",
+          "feedbackAbove": "Sesuaikan posisi badan dan kaki kanan sesuai posisi tahap ini."
+        }
+      ],
+      "templates": [
+        [
+          83.7287,
+          100.8004,
+          83.4405,
+          141.2429,
+          1.3573,
+          98.3771,
+          1.8772
+        ],
+        [
+          103.4164,
+          117.6188,
+          78.4693,
+          103.1159,
+          1.4791,
+          137.2894,
+          2.3124
+        ],
+        [
+          90.3172,
+          104.7232,
+          84.5793,
+          126.3173,
+          1.4193,
+          127.8973,
+          2.0941
+        ],
+        [
+          74.046,
+          84.1977,
+          81.7445,
+          131.8731,
+          1.1408,
+          104.9466,
+          1.8507
+        ],
+        [
+          83.1772,
+          99.6687,
+          80.2191,
+          154.1324,
+          1.4678,
+          100.4203,
+          2.0257
+        ],
+        [
+          95.6036,
+          104.22,
+          81.8417,
+          114.1918,
+          1.2928,
+          140.4004,
+          2.135
+        ],
+        [
+          94.0627,
+          103.5594,
+          86.126,
+          126.6694,
+          1.2432,
+          119.4025,
+          2.047
+        ],
+        [
+          71.0151,
+          89.4301,
+          82.6635,
+          136.9155,
+          1.1973,
+          96.3372,
+          1.8063
+        ],
+        [
+          87.1933,
+          101.9578,
+          83.9458,
+          145.8627,
+          1.486,
+          103.6899,
+          2.0376
+        ]
+      ]
+    },
+    {
+      "id": "step-4",
+      "label": "Angkat dada",
+      "instruction": "Lengkungkan badan ke bawah dan arahkan dada serta kepala ke depan.",
+      "datasetStep": 4,
+      "illustrationId": "marjariasana-step-4",
+      "cameraView": "back-right",
+      "holdMs": 6000,
+      "features": [
+        {
+          "id": "required-right-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            24,
+            26,
+            28
+          ],
+          "tolerance": 4.800000000000001,
+          "feedbackBelow": "Sesuaikan posisi. Lengkungkan badan ke bawah dan arahkan dada serta kepala ke depan.",
+          "feedbackAbove": "Sesuaikan posisi. Lengkungkan badan ke bawah dan arahkan dada serta kepala ke depan."
+        },
+        {
+          "id": "required-right-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            24,
+            26
+          ],
+          "tolerance": 6.6000000000000005,
+          "feedbackBelow": "Sesuaikan posisi. Lengkungkan badan ke bawah dan arahkan dada serta kepala ke depan.",
+          "feedbackAbove": "Sesuaikan posisi. Lengkungkan badan ke bawah dan arahkan dada serta kepala ke depan."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 6.6000000000000005,
+          "feedbackBelow": "Sesuaikan posisi. Lengkungkan badan ke bawah dan arahkan dada serta kepala ke depan.",
+          "feedbackAbove": "Sesuaikan posisi. Lengkungkan badan ke bawah dan arahkan dada serta kepala ke depan."
+        },
+        {
+          "id": "required-right-neck",
+          "type": "angleDegrees",
+          "landmarks": [
+            8,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Lengkungkan badan ke bawah dan arahkan dada serta kepala ke depan.",
+          "feedbackAbove": "Sesuaikan posisi. Lengkungkan badan ke bawah dan arahkan dada serta kepala ke depan."
+        },
+        {
+          "id": "required-right-hand-knee",
+          "type": "distanceRatio",
+          "landmarks": [
+            16,
+            26
+          ],
+          "scaleLandmarks": [
+            12,
+            24
+          ],
+          "tolerance": 0.1,
+          "feedbackBelow": "Sesuaikan posisi. Lengkungkan badan ke bawah dan arahkan dada serta kepala ke depan.",
+          "feedbackAbove": "Sesuaikan posisi. Lengkungkan badan ke bawah dan arahkan dada serta kepala ke depan."
+        },
+        {
+          "id": "required-right-head-pitch",
+          "type": "angleDegrees",
+          "landmarks": [
+            0,
+            8,
+            12
+          ],
+          "tolerance": 7.700000000000001,
+          "feedbackBelow": "Sesuaikan posisi. Lengkungkan badan ke bawah dan arahkan dada serta kepala ke depan.",
+          "feedbackAbove": "Sesuaikan posisi. Lengkungkan badan ke bawah dan arahkan dada serta kepala ke depan."
+        }
+      ],
+      "templates": [
+        [
+          95.9441,
+          118.8108,
+          75.6564,
+          128.8956,
+          1.4355,
+          124.0943
+        ],
+        [
+          75.9253,
+          108.5079,
+          63.4042,
+          128.6529,
+          1.1832,
+          132.2099
+        ],
+        [
+          81.5112,
+          107.6519,
+          76.8278,
+          134.7039,
+          1.3796,
+          131.6505
+        ],
+        [
+          93.3113,
+          115.2779,
+          70.3113,
+          131.1196,
+          1.215,
+          132.8706
+        ],
+        [
+          86.576,
+          108.8143,
+          69.5172,
+          129.4482,
+          1.2799,
+          118.8342
+        ],
+        [
+          103.8612,
+          125.0789,
+          68.6424,
+          128.7085,
+          1.4277,
+          131.0822
+        ],
+        [
+          96.0147,
+          120.9959,
+          78.5441,
+          124.8397,
+          1.4108,
+          133.155
+        ],
+        [
+          93.8645,
+          116.2612,
+          73.8631,
+          131.4852,
+          1.4086,
+          117.987
+        ],
+        [
+          100.2012,
+          116.8335,
+          74.9454,
+          127.3749,
+          1.4184,
+          124.5319
+        ],
+        [
+          90.2657,
+          110.9978,
+          69.9786,
+          130.5013,
+          1.3141,
+          120.433
+        ]
+      ]
+    }
+  ]
+}

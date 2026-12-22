@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "asanaId": "bhujangasana",
+  "name": "Bhujangasana",
+  "cameraView": "front-right",
+  "minVisibility": 0.6,
+  "steps": [
+    {
+      "id": "step-1",
+      "label": "Tengkurap",
+      "instruction": "Berbaring tengkurap dengan kaki memanjang dan dada dekat lantai.",
+      "datasetStep": 1,
+      "illustrationId": "bhujangasana-step-1",
+      "cameraView": "front-right",
+      "holdMs": 3000,
+      "features": [
+        {
+          "id": "required-right-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            24,
+            26,
+            28
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring tengkurap dengan kaki memanjang dan dada dekat lantai.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring tengkurap dengan kaki memanjang dan dada dekat lantai."
+        },
+        {
+          "id": "required-right-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            24,
+            26
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring tengkurap dengan kaki memanjang dan dada dekat lantai.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring tengkurap dengan kaki memanjang dan dada dekat lantai."
+        },
+        {
+          "id": "required-right-elbow",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            14,
+            16
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring tengkurap dengan kaki memanjang dan dada dekat lantai.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring tengkurap dengan kaki memanjang dan dada dekat lantai."
+        },
+        {
+          "id": "required-right-hand-hip",
+          "type": "distanceRatio",
+          "landmarks": [
+            16,
+            24
+          ],
+          "scaleLandmarks": [
+            12,
+            24
+          ],
+          "tolerance": 0.2,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring tengkurap dengan kaki memanjang dan dada dekat lantai.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring tengkurap dengan kaki memanjang dan dada dekat lantai."
+        },
+        {
+          "id": "required-right-head-pitch",
+          "type": "angleDegrees",
+          "landmarks": [
+            0,
+            8,
+            12
+          ],
+          "tolerance": 14.0,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring tengkurap dengan kaki memanjang dan dada dekat lantai.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring tengkurap dengan kaki memanjang dan dada dekat lantai."
+        }
+      ],
+      "templates": [
+        [
+          172.8254,
+          167.1106,
+          174.1025,
+          0.4117,
+          115.286
+        ],
+        [
+          173.3504,
+          172.3578,
+          162.8758,
+          0.4122,
+          131.8719
+        ],
+        [
+          173.3759,
+          169.0126,
+          176.7479,
+          0.3426,
+          105.6122
+        ]
+      ]
+    },
+    {
+      "id": "step-2",
+      "label": "Angkat dada",
+      "instruction": "Angkat dada dengan tumpuan tangan sambil mempertahankan kaki memanjang.",
+      "datasetStep": 2,
+      "illustrationId": "bhujangasana-step-2",
+      "cameraView": "front-left",
+      "holdMs": 8000,
+      "features": [
+        {
+          "id": "required-left-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            23,
+            25,
+            27
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Angkat dada dengan tumpuan tangan sambil mempertahankan kaki memanjang.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat dada dengan tumpuan tangan sambil mempertahankan kaki memanjang."
+        },
+        {
+          "id": "required-left-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            23,
+            25
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Angkat dada dengan tumpuan tangan sambil mempertahankan kaki memanjang.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat dada dengan tumpuan tangan sambil mempertahankan kaki memanjang."
+        },
+        {
+          "id": "required-left-elbow",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            13,
+            15
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Angkat dada dengan tumpuan tangan sambil mempertahankan kaki memanjang.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat dada dengan tumpuan tangan sambil mempertahankan kaki memanjang."
+        },
+        {
+          "id": "required-left-hand-hip",
+          "type": "distanceRatio",
+          "landmarks": [
+            15,
+            23
+          ],
+          "scaleLandmarks": [
+            11,
+            23
+          ],
+          "tolerance": 0.2,
+          "feedbackBelow": "Sesuaikan posisi. Angkat dada dengan tumpuan tangan sambil mempertahankan kaki memanjang.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat dada dengan tumpuan tangan sambil mempertahankan kaki memanjang."
+        },
+        {
+          "id": "required-left-head-pitch",
+          "type": "angleDegrees",
+          "landmarks": [
+            0,
+            7,
+            11
+          ],
+          "tolerance": 14.0,
+          "feedbackBelow": "Sesuaikan posisi. Angkat dada dengan tumpuan tangan sambil mempertahankan kaki memanjang.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat dada dengan tumpuan tangan sambil mempertahankan kaki memanjang."
+        }
+      ],
+      "templates": [
+        [
+          159.326,
+          174.7564,
+          89.9774,
+          0.7454,
+          142.3605
+        ],
+        [
+          156.1354,
+          163.7862,
+          73.8051,
+          1.0825,
+          145.7694
+        ],
+        [
+          159.5333,
+          171.0615,
+          103.6169,
+          0.69,
+          141.3462
+        ],
+        [
+          157.4647,
+          170.8976,
+          78.8823,
+          0.8489,
+          142.6139
+        ],
+        [
+          158.2828,
+          172.5408,
+          80.6264,
+          1.0035,
+          142.4383
+        ],
+        [
+          152.5618,
+          165.1417,
+          85.6123,
+          0.7303,
+          143.701
+        ],
+        [
+          159.1533,
+          171.4945,
+          92.9144,
+          0.8419,
+          144.1961
+        ]
+      ]
+    },
+    {
+      "id": "step-3",
+      "label": "Kembali tengkurap",
+      "instruction": "Turunkan dada kembali dan pertahankan kaki memanjang.",
+      "datasetStep": 3,
+      "illustrationId": "bhujangasana-step-3",
+      "cameraView": "front-right",
+      "holdMs": 3000,
+      "features": [
+        {
+          "id": "required-right-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            24,
+            26,
+            28
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Turunkan dada kembali dan pertahankan kaki memanjang.",
+          "feedbackAbove": "Sesuaikan posisi. Turunkan dada kembali dan pertahankan kaki memanjang."
+        },
+        {
+          "id": "required-right-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            24,
+            26
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Turunkan dada kembali dan pertahankan kaki memanjang.",
+          "feedbackAbove": "Sesuaikan posisi. Turunkan dada kembali dan pertahankan kaki memanjang."
+        },
+        {
+          "id": "required-right-elbow",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            14,
+            16
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Turunkan dada kembali dan pertahankan kaki memanjang.",
+          "feedbackAbove": "Sesuaikan posisi. Turunkan dada kembali dan pertahankan kaki memanjang."
+        },
+        {
+          "id": "required-right-hand-hip",
+          "type": "distanceRatio",
+          "landmarks": [
+            16,
+            24
+          ],
+          "scaleLandmarks": [
+            12,
+            24
+          ],
+          "tolerance": 0.2,
+          "feedbackBelow": "Sesuaikan posisi. Turunkan dada kembali dan pertahankan kaki memanjang.",
+          "feedbackAbove": "Sesuaikan posisi. Turunkan dada kembali dan pertahankan kaki memanjang."
+        },
+        {
+          "id": "required-right-head-pitch",
+          "type": "angleDegrees",
+          "landmarks": [
+            0,
+            8,
+            12
+          ],
+          "tolerance": 14.0,
+          "feedbackBelow": "Sesuaikan posisi. Turunkan dada kembali dan pertahankan kaki memanjang.",
+          "feedbackAbove": "Sesuaikan posisi. Turunkan dada kembali dan pertahankan kaki memanjang."
+        }
+      ],
+      "templates": [
+        [
+          172.8254,
+          167.1106,
+          174.1025,
+          0.4117,
+          115.286
+        ],
+        [
+          173.3504,
+          172.3578,
+          162.8758,
+          0.4122,
+          131.8719
+        ],
+        [
+          173.3759,
+          169.0126,
+          176.7479,
+          0.3426,
+          105.6122
+        ]
+      ]
+    }
+  ]
+}

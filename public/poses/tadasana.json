@@ -1,0 +1,777 @@
+{
+  "schemaVersion": 1,
+  "asanaId": "tadasana",
+  "name": "Tadasana",
+  "cameraView": "front",
+  "minVisibility": 0.6,
+  "steps": [
+    {
+      "id": "step-1",
+      "label": "Posisi awal",
+      "instruction": "Berdiri tegak dengan kedua kaki rapat dan lengan di sisi badan.",
+      "datasetStep": 1,
+      "illustrationId": "tadasana-step-1",
+      "cameraView": "front",
+      "holdMs": 3000,
+      "features": [
+        {
+          "id": "required-left-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Arahkan lengan kiri di sisi tubuh.",
+          "feedbackAbove": "Arahkan lengan kiri di sisi tubuh."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 14.399999999999999,
+          "feedbackBelow": "Arahkan lengan kanan di sisi tubuh.",
+          "feedbackAbove": "Arahkan lengan kanan di sisi tubuh."
+        },
+        {
+          "id": "required-left-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            23,
+            25
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berdiri tegak dengan kedua kaki rapat dan lengan di sisi badan.",
+          "feedbackAbove": "Sesuaikan posisi. Berdiri tegak dengan kedua kaki rapat dan lengan di sisi badan."
+        },
+        {
+          "id": "required-left-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            23,
+            25,
+            27
+          ],
+          "tolerance": 24.0,
+          "feedbackBelow": "Sesuaikan posisi. Berdiri tegak dengan kedua kaki rapat dan lengan di sisi badan.",
+          "feedbackAbove": "Sesuaikan posisi. Berdiri tegak dengan kedua kaki rapat dan lengan di sisi badan."
+        },
+        {
+          "id": "required-left-ankle-gap",
+          "type": "distanceRatio",
+          "landmarks": [
+            27,
+            28
+          ],
+          "scaleLandmarks": [
+            23,
+            24
+          ],
+          "tolerance": 0.22,
+          "feedbackBelow": "Sesuaikan posisi. Berdiri tegak dengan kedua kaki rapat dan lengan di sisi badan.",
+          "feedbackAbove": "Sesuaikan posisi. Berdiri tegak dengan kedua kaki rapat dan lengan di sisi badan."
+        }
+      ],
+      "templates": [
+        [
+          23.6831,
+          14.4353,
+          168.426,
+          150.5561,
+          0.4261
+        ],
+        [
+          27.8248,
+          15.4706,
+          166.9718,
+          149.4434,
+          0.6137
+        ],
+        [
+          20.4726,
+          23.4561,
+          167.9074,
+          152.1013,
+          0.3853
+        ],
+        [
+          18.1733,
+          18.8581,
+          173.4402,
+          147.2172,
+          0.3795
+        ],
+        [
+          19.7037,
+          24.0562,
+          168.171,
+          149.7632,
+          0.485
+        ],
+        [
+          26.6412,
+          13.7498,
+          165.2807,
+          150.7356,
+          0.5183
+        ],
+        [
+          19.4802,
+          19.1461,
+          168.8034,
+          151.618,
+          0.3291
+        ],
+        [
+          25.5751,
+          13.5561,
+          168.3491,
+          149.7698,
+          0.498
+        ],
+        [
+          22.1712,
+          17.7007,
+          167.7541,
+          149.8762,
+          0.3752
+        ],
+        [
+          22.9939,
+          15.4037,
+          166.069,
+          150.5074,
+          0.4184
+        ],
+        [
+          25.8538,
+          15.7746,
+          166.5108,
+          151.8821,
+          0.4627
+        ],
+        [
+          19.1801,
+          22.8415,
+          166.2417,
+          152.0371,
+          0.3467
+        ]
+      ]
+    },
+    {
+      "id": "step-2",
+      "label": "Lengan ke depan",
+      "instruction": "Arahkan kedua lengan lurus ke depan setinggi bahu.",
+      "datasetStep": 2,
+      "illustrationId": "tadasana-step-2",
+      "cameraView": "front",
+      "holdMs": 5000,
+      "features": [
+        {
+          "id": "required-left-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 6.503300000000003,
+          "feedbackBelow": "Arahkan lengan kiri ke depan setinggi bahu.",
+          "feedbackAbove": "Arahkan lengan kiri ke depan setinggi bahu."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 6.1192999999999955,
+          "feedbackBelow": "Arahkan lengan kanan ke depan setinggi bahu.",
+          "feedbackAbove": "Arahkan lengan kanan ke depan setinggi bahu."
+        },
+        {
+          "id": "required-left-arm-front",
+          "type": "angleDegrees",
+          "landmarks": [
+            15,
+            7,
+            0
+          ],
+          "tolerance": 18.0,
+          "feedbackBelow": "Arahkan tangan kiri ke depan tubuh, setinggi bahu.",
+          "feedbackAbove": "Arahkan tangan kiri ke depan tubuh, setinggi bahu."
+        },
+        {
+          "id": "required-right-arm-front",
+          "type": "angleDegrees",
+          "landmarks": [
+            16,
+            8,
+            0
+          ],
+          "tolerance": 18.0,
+          "feedbackBelow": "Arahkan tangan kanan ke depan tubuh, setinggi bahu.",
+          "feedbackAbove": "Arahkan tangan kanan ke depan tubuh, setinggi bahu."
+        },
+        {
+          "id": "required-left-elbow",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            13,
+            15
+          ],
+          "tolerance": 22.0,
+          "feedbackBelow": "Sesuaikan posisi. Arahkan kedua lengan lurus ke depan setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Arahkan kedua lengan lurus ke depan setinggi bahu."
+        }
+      ],
+      "templates": [
+        [
+          84.3299,
+          95.8776,
+          22.151,
+          43.6214,
+          145.2333
+        ],
+        [
+          67.9159,
+          64.1109,
+          21.2349,
+          51.5985,
+          160.0805
+        ],
+        [
+          61.5033,
+          64.6756,
+          41.1714,
+          26.1856,
+          142.9167
+        ],
+        [
+          101.5871,
+          93.1113,
+          14.4969,
+          66.5182,
+          148.7552
+        ],
+        [
+          92.3111,
+          111.8807,
+          16.9437,
+          36.5362,
+          127.2218
+        ],
+        [
+          68.6521,
+          70.8668,
+          31.527,
+          36.2252,
+          162.0305
+        ],
+        [
+          85.0225,
+          86.0152,
+          8.4595,
+          55.4599,
+          135.0601
+        ],
+        [
+          97.399,
+          87.819,
+          3.7596,
+          63.5022,
+          149.8853
+        ],
+        [
+          72.1859,
+          71.7834,
+          24.6975,
+          48.5094,
+          157.157
+        ]
+      ]
+    },
+    {
+      "id": "step-3",
+      "label": "Lengan ke atas",
+      "instruction": "Angkat kedua lengan lurus ke atas dan dekatkan kedua tangan.",
+      "datasetStep": 3,
+      "illustrationId": "tadasana-step-3",
+      "cameraView": "front",
+      "holdMs": 15000,
+      "features": [
+        {
+          "id": "required-left-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 8.399999999999999,
+          "feedbackBelow": "Arahkan lengan kiri ke atas.",
+          "feedbackAbove": "Arahkan lengan kiri ke atas."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Arahkan lengan kanan ke atas.",
+          "feedbackAbove": "Arahkan lengan kanan ke atas."
+        },
+        {
+          "id": "required-left-wrist-rise",
+          "type": "angleDegrees",
+          "landmarks": [
+            15,
+            11,
+            23
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Angkat kedua lengan lurus ke atas dan dekatkan kedua tangan.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat kedua lengan lurus ke atas dan dekatkan kedua tangan."
+        },
+        {
+          "id": "required-right-wrist-rise",
+          "type": "angleDegrees",
+          "landmarks": [
+            16,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Angkat kedua lengan lurus ke atas dan dekatkan kedua tangan.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat kedua lengan lurus ke atas dan dekatkan kedua tangan."
+        },
+        {
+          "id": "required-left-elbow",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            13,
+            15
+          ],
+          "tolerance": 8.399999999999999,
+          "feedbackBelow": "Sesuaikan posisi. Angkat kedua lengan lurus ke atas dan dekatkan kedua tangan.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat kedua lengan lurus ke atas dan dekatkan kedua tangan."
+        },
+        {
+          "id": "required-left-hand-gap",
+          "type": "distanceRatio",
+          "landmarks": [
+            15,
+            16
+          ],
+          "scaleLandmarks": [
+            11,
+            12
+          ],
+          "tolerance": 0.2,
+          "feedbackBelow": "Sesuaikan posisi. Angkat kedua lengan lurus ke atas dan dekatkan kedua tangan.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat kedua lengan lurus ke atas dan dekatkan kedua tangan."
+        }
+      ],
+      "templates": [
+        [
+          175.5961,
+          172.4392,
+          172.7571,
+          175.3919,
+          172.2554,
+          0.8286
+        ],
+        [
+          165.9915,
+          169.0352,
+          169.135,
+          178.6959,
+          166.0536,
+          0.9831
+        ],
+        [
+          170.1749,
+          173.3622,
+          171.143,
+          166.8079,
+          171.56,
+          0.8659
+        ],
+        [
+          173.4649,
+          171.6922,
+          169.7384,
+          174.6656,
+          170.309,
+          0.7044
+        ],
+        [
+          174.2881,
+          179.2503,
+          175.1585,
+          167.6481,
+          171.8797,
+          0.8502
+        ],
+        [
+          171.6413,
+          169.6441,
+          167.4252,
+          168.0608,
+          171.0105,
+          0.7739
+        ],
+        [
+          169.8503,
+          170.604,
+          168.5149,
+          178.0553,
+          167.6426,
+          0.749
+        ],
+        [
+          171.016,
+          170.2807,
+          169.6406,
+          168.4187,
+          174.1201,
+          0.8974
+        ],
+        [
+          174.1619,
+          174.1194,
+          173.962,
+          172.5724,
+          170.5422,
+          0.877
+        ],
+        [
+          173.6772,
+          171.8168,
+          170.0222,
+          167.6933,
+          170.7349,
+          0.8104
+        ],
+        [
+          175.4953,
+          172.222,
+          173.4384,
+          173.9398,
+          173.815,
+          0.7929
+        ]
+      ]
+    },
+    {
+      "id": "step-4",
+      "label": "Turunkan lengan ke depan",
+      "instruction": "Turunkan kedua lengan sampai lurus ke depan setinggi bahu.",
+      "datasetStep": 4,
+      "illustrationId": "tadasana-step-4",
+      "cameraView": "front",
+      "holdMs": 5000,
+      "features": [
+        {
+          "id": "required-left-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 6.503300000000003,
+          "feedbackBelow": "Arahkan lengan kiri ke depan setinggi bahu.",
+          "feedbackAbove": "Arahkan lengan kiri ke depan setinggi bahu."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 6.1192999999999955,
+          "feedbackBelow": "Arahkan lengan kanan ke depan setinggi bahu.",
+          "feedbackAbove": "Arahkan lengan kanan ke depan setinggi bahu."
+        },
+        {
+          "id": "required-left-arm-front",
+          "type": "angleDegrees",
+          "landmarks": [
+            15,
+            7,
+            0
+          ],
+          "tolerance": 18.0,
+          "feedbackBelow": "Arahkan tangan kiri ke depan tubuh, setinggi bahu.",
+          "feedbackAbove": "Arahkan tangan kiri ke depan tubuh, setinggi bahu."
+        },
+        {
+          "id": "required-right-arm-front",
+          "type": "angleDegrees",
+          "landmarks": [
+            16,
+            8,
+            0
+          ],
+          "tolerance": 18.0,
+          "feedbackBelow": "Arahkan tangan kanan ke depan tubuh, setinggi bahu.",
+          "feedbackAbove": "Arahkan tangan kanan ke depan tubuh, setinggi bahu."
+        },
+        {
+          "id": "required-left-elbow",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            13,
+            15
+          ],
+          "tolerance": 22.0,
+          "feedbackBelow": "Sesuaikan posisi. Turunkan kedua lengan sampai lurus ke depan setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Turunkan kedua lengan sampai lurus ke depan setinggi bahu."
+        }
+      ],
+      "templates": [
+        [
+          84.3299,
+          95.8776,
+          22.151,
+          43.6214,
+          145.2333
+        ],
+        [
+          67.9159,
+          64.1109,
+          21.2349,
+          51.5985,
+          160.0805
+        ],
+        [
+          61.5033,
+          64.6756,
+          41.1714,
+          26.1856,
+          142.9167
+        ],
+        [
+          101.5871,
+          93.1113,
+          14.4969,
+          66.5182,
+          148.7552
+        ],
+        [
+          92.3111,
+          111.8807,
+          16.9437,
+          36.5362,
+          127.2218
+        ],
+        [
+          68.6521,
+          70.8668,
+          31.527,
+          36.2252,
+          162.0305
+        ],
+        [
+          85.0225,
+          86.0152,
+          8.4595,
+          55.4599,
+          135.0601
+        ],
+        [
+          97.399,
+          87.819,
+          3.7596,
+          63.5022,
+          149.8853
+        ],
+        [
+          72.1859,
+          71.7834,
+          24.6975,
+          48.5094,
+          157.157
+        ]
+      ]
+    },
+    {
+      "id": "step-5",
+      "label": "Kembali berdiri",
+      "instruction": "Turunkan lengan ke sisi badan dan kembali berdiri dengan kaki rapat.",
+      "datasetStep": 5,
+      "illustrationId": "tadasana-step-5",
+      "cameraView": "front",
+      "holdMs": 3000,
+      "features": [
+        {
+          "id": "required-left-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Arahkan lengan kiri di sisi tubuh.",
+          "feedbackAbove": "Arahkan lengan kiri di sisi tubuh."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 14.399999999999999,
+          "feedbackBelow": "Arahkan lengan kanan di sisi tubuh.",
+          "feedbackAbove": "Arahkan lengan kanan di sisi tubuh."
+        },
+        {
+          "id": "required-left-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            23,
+            25
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Turunkan lengan ke sisi badan dan kembali berdiri dengan kaki rapat.",
+          "feedbackAbove": "Sesuaikan posisi. Turunkan lengan ke sisi badan dan kembali berdiri dengan kaki rapat."
+        },
+        {
+          "id": "required-left-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            23,
+            25,
+            27
+          ],
+          "tolerance": 24.0,
+          "feedbackBelow": "Sesuaikan posisi. Turunkan lengan ke sisi badan dan kembali berdiri dengan kaki rapat.",
+          "feedbackAbove": "Sesuaikan posisi. Turunkan lengan ke sisi badan dan kembali berdiri dengan kaki rapat."
+        },
+        {
+          "id": "required-left-ankle-gap",
+          "type": "distanceRatio",
+          "landmarks": [
+            27,
+            28
+          ],
+          "scaleLandmarks": [
+            23,
+            24
+          ],
+          "tolerance": 0.22,
+          "feedbackBelow": "Sesuaikan posisi. Turunkan lengan ke sisi badan dan kembali berdiri dengan kaki rapat.",
+          "feedbackAbove": "Sesuaikan posisi. Turunkan lengan ke sisi badan dan kembali berdiri dengan kaki rapat."
+        }
+      ],
+      "templates": [
+        [
+          23.6831,
+          14.4353,
+          168.426,
+          150.5561,
+          0.4261
+        ],
+        [
+          27.8248,
+          15.4706,
+          166.9718,
+          149.4434,
+          0.6137
+        ],
+        [
+          20.4726,
+          23.4561,
+          167.9074,
+          152.1013,
+          0.3853
+        ],
+        [
+          18.1733,
+          18.8581,
+          173.4402,
+          147.2172,
+          0.3795
+        ],
+        [
+          19.7037,
+          24.0562,
+          168.171,
+          149.7632,
+          0.485
+        ],
+        [
+          26.6412,
+          13.7498,
+          165.2807,
+          150.7356,
+          0.5183
+        ],
+        [
+          19.4802,
+          19.1461,
+          168.8034,
+          151.618,
+          0.3291
+        ],
+        [
+          25.5751,
+          13.5561,
+          168.3491,
+          149.7698,
+          0.498
+        ],
+        [
+          22.1712,
+          17.7007,
+          167.7541,
+          149.8762,
+          0.3752
+        ],
+        [
+          22.9939,
+          15.4037,
+          166.069,
+          150.5074,
+          0.4184
+        ],
+        [
+          25.8538,
+          15.7746,
+          166.5108,
+          151.8821,
+          0.4627
+        ],
+        [
+          19.1801,
+          22.8415,
+          166.2417,
+          152.0371,
+          0.3467
+        ]
+      ]
+    }
+  ]
+}

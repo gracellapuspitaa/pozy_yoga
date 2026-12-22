@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "asanaId": "viparita-karani",
+  "name": "Viparita Karani",
+  "cameraView": "right-side",
+  "minVisibility": 0.6,
+  "steps": [
+    {
+      "id": "step-1",
+      "label": "Berbaring awal",
+      "instruction": "Berbaring telentang dengan kedua kaki memanjang dan lengan di sisi badan.",
+      "datasetStep": 1,
+      "illustrationId": "viparita-karani-step-1",
+      "cameraView": "right-side",
+      "holdMs": 3000,
+      "features": [
+        {
+          "id": "required-right-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            24,
+            26
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring telentang dengan kedua kaki memanjang dan lengan di sisi badan.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring telentang dengan kedua kaki memanjang dan lengan di sisi badan."
+        },
+        {
+          "id": "required-right-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            24,
+            26,
+            28
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring telentang dengan kedua kaki memanjang dan lengan di sisi badan.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring telentang dengan kedua kaki memanjang dan lengan di sisi badan."
+        },
+        {
+          "id": "required-right-hand-hip",
+          "type": "distanceRatio",
+          "landmarks": [
+            16,
+            24
+          ],
+          "scaleLandmarks": [
+            12,
+            24
+          ],
+          "tolerance": 0.2,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring telentang dengan kedua kaki memanjang dan lengan di sisi badan.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring telentang dengan kedua kaki memanjang dan lengan di sisi badan."
+        },
+        {
+          "id": "required-right-neck",
+          "type": "angleDegrees",
+          "landmarks": [
+            8,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring telentang dengan kedua kaki memanjang dan lengan di sisi badan.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring telentang dengan kedua kaki memanjang dan lengan di sisi badan."
+        },
+        {
+          "id": "required-right-body-fold",
+          "type": "distanceRatio",
+          "landmarks": [
+            12,
+            28
+          ],
+          "scaleLandmarks": [
+            12,
+            24
+          ],
+          "tolerance": 0.24,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring telentang dengan kedua kaki memanjang dan lengan di sisi badan.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring telentang dengan kedua kaki memanjang dan lengan di sisi badan."
+        }
+      ],
+      "templates": [
+        [
+          176.1096,
+          168.7057,
+          0.4462,
+          144.098,
+          2.4493
+        ],
+        [
+          177.8548,
+          153.7531,
+          0.3796,
+          140.6832,
+          2.4687
+        ],
+        [
+          172.4256,
+          172.3974,
+          0.4842,
+          130.7674,
+          2.4684
+        ],
+        [
+          175.7003,
+          160.221,
+          0.4246,
+          149.1012,
+          2.502
+        ],
+        [
+          168.7808,
+          171.1546,
+          0.389,
+          138.5396,
+          2.4488
+        ],
+        [
+          175.1182,
+          161.4592,
+          0.3852,
+          140.0854,
+          2.4417
+        ],
+        [
+          173.6708,
+          167.6604,
+          0.418,
+          151.3354,
+          2.5684
+        ],
+        [
+          178.6901,
+          169.9277,
+          0.4372,
+          136.3088,
+          2.4516
+        ],
+        [
+          174.2705,
+          174.5572,
+          0.4583,
+          135.7088,
+          2.5214
+        ],
+        [
+          176.9852,
+          158.5216,
+          0.3782,
+          144.4642,
+          2.4569
+        ],
+        [
+          175.8814,
+          164.6041,
+          0.4111,
+          145.1615,
+          2.4348
+        ],
+        [
+          172.6899,
+          174.3104,
+          0.4385,
+          141.436,
+          2.5023
+        ]
+      ]
+    },
+    {
+      "id": "step-2",
+      "label": "Panggul terangkat",
+      "instruction": "Angkat panggul dan topang badan dengan tangan sambil menjaga kedua kaki memanjang.",
+      "datasetStep": 2,
+      "illustrationId": "viparita-karani-step-2",
+      "cameraView": "right-side",
+      "holdMs": 8000,
+      "features": [
+        {
+          "id": "required-right-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            24,
+            26
+          ],
+          "tolerance": 14.399999999999999,
+          "feedbackBelow": "Sesuaikan posisi. Angkat panggul dan topang badan dengan tangan sambil menjaga kedua kaki memanjang.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat panggul dan topang badan dengan tangan sambil menjaga kedua kaki memanjang."
+        },
+        {
+          "id": "required-right-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            24,
+            26,
+            28
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Angkat panggul dan topang badan dengan tangan sambil menjaga kedua kaki memanjang.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat panggul dan topang badan dengan tangan sambil menjaga kedua kaki memanjang."
+        },
+        {
+          "id": "required-right-hand-hip",
+          "type": "distanceRatio",
+          "landmarks": [
+            16,
+            24
+          ],
+          "scaleLandmarks": [
+            12,
+            24
+          ],
+          "tolerance": 0.2,
+          "feedbackBelow": "Sesuaikan posisi. Angkat panggul dan topang badan dengan tangan sambil menjaga kedua kaki memanjang.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat panggul dan topang badan dengan tangan sambil menjaga kedua kaki memanjang."
+        },
+        {
+          "id": "required-right-elbow",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            14,
+            16
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Angkat panggul dan topang badan dengan tangan sambil menjaga kedua kaki memanjang.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat panggul dan topang badan dengan tangan sambil menjaga kedua kaki memanjang."
+        },
+        {
+          "id": "required-right-neck",
+          "type": "angleDegrees",
+          "landmarks": [
+            8,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Angkat panggul dan topang badan dengan tangan sambil menjaga kedua kaki memanjang.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat panggul dan topang badan dengan tangan sambil menjaga kedua kaki memanjang."
+        },
+        {
+          "id": "required-right-body-fold",
+          "type": "distanceRatio",
+          "landmarks": [
+            12,
+            28
+          ],
+          "scaleLandmarks": [
+            12,
+            24
+          ],
+          "tolerance": 0.24,
+          "feedbackBelow": "Sesuaikan posisi. Angkat panggul dan topang badan dengan tangan sambil menjaga kedua kaki memanjang.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat panggul dan topang badan dengan tangan sambil menjaga kedua kaki memanjang."
+        }
+      ],
+      "templates": [
+        [
+          79.4654,
+          162.5883,
+          0.4438,
+          96.9405,
+          120.2234,
+          2.0698
+        ],
+        [
+          97.2654,
+          166.4145,
+          0.4838,
+          93.6503,
+          108.9627,
+          2.5896
+        ],
+        [
+          63.4616,
+          170.2848,
+          0.3543,
+          106.5134,
+          132.799,
+          1.6305
+        ],
+        [
+          84.0673,
+          168.0384,
+          0.4681,
+          98.4873,
+          98.5448,
+          2.0312
+        ],
+        [
+          62.6329,
+          157.5304,
+          0.5549,
+          92.6877,
+          115.5294,
+          1.686
+        ],
+        [
+          84.0645,
+          167.6653,
+          0.5649,
+          87.1631,
+          117.01,
+          2.2064
+        ],
+        [
+          78.4968,
+          160.2058,
+          0.5052,
+          91.159,
+          107.5763,
+          1.968
+        ],
+        [
+          65.1372,
+          162.0155,
+          0.5612,
+          91.6365,
+          114.5067,
+          1.8359
+        ],
+        [
+          77.0965,
+          164.5246,
+          0.5351,
+          89.2272,
+          122.6263,
+          2.0809
+        ],
+        [
+          64.0872,
+          162.3445,
+          0.5044,
+          97.9148,
+          112.2919,
+          1.7924
+        ]
+      ]
+    }
+  ]
+}

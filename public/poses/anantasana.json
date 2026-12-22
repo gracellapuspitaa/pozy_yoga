@@ -1,0 +1,719 @@
+{
+  "schemaVersion": 1,
+  "asanaId": "anantasana",
+  "name": "Anantasana",
+  "cameraView": "left-side",
+  "minVisibility": 0.6,
+  "steps": [
+    {
+      "id": "step-1",
+      "label": "Berbaring awal",
+      "instruction": "Berbaring telentang dengan kaki memanjang dan lengan di sisi badan.",
+      "datasetStep": 1,
+      "illustrationId": "anantasana-step-1",
+      "cameraView": "left-side",
+      "holdMs": 3000,
+      "features": [
+        {
+          "id": "required-left-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            23,
+            25
+          ],
+          "tolerance": 24.0,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring telentang dengan kaki memanjang dan lengan di sisi badan.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring telentang dengan kaki memanjang dan lengan di sisi badan."
+        },
+        {
+          "id": "required-right-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            24,
+            26
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring telentang dengan kaki memanjang dan lengan di sisi badan.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring telentang dengan kaki memanjang dan lengan di sisi badan."
+        },
+        {
+          "id": "required-left-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            23,
+            25,
+            27
+          ],
+          "tolerance": 17.4,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring telentang dengan kaki memanjang dan lengan di sisi badan.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring telentang dengan kaki memanjang dan lengan di sisi badan."
+        },
+        {
+          "id": "required-left-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring telentang dengan kaki memanjang dan lengan di sisi badan.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring telentang dengan kaki memanjang dan lengan di sisi badan."
+        },
+        {
+          "id": "required-left-ankle-gap",
+          "type": "distanceRatio",
+          "landmarks": [
+            27,
+            28
+          ],
+          "scaleLandmarks": [
+            23,
+            24
+          ],
+          "tolerance": 0.22,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring telentang dengan kaki memanjang dan lengan di sisi badan.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring telentang dengan kaki memanjang dan lengan di sisi badan."
+        }
+      ],
+      "templates": [
+        [
+          173.5959,
+          167.9281,
+          162.5814,
+          24.5979,
+          0.9516
+        ],
+        [
+          147.3221,
+          152.8631,
+          159.0739,
+          58.4972,
+          0.391
+        ],
+        [
+          171.8488,
+          162.9619,
+          143.7229,
+          25.3038,
+          0.6547
+        ],
+        [
+          169.9778,
+          153.0668,
+          173.2748,
+          23.6274,
+          0.9378
+        ],
+        [
+          179.2442,
+          161.2971,
+          164.1827,
+          26.6796,
+          0.9132
+        ],
+        [
+          169.7674,
+          164.8413,
+          150.0523,
+          24.7851,
+          0.6635
+        ],
+        [
+          167.4862,
+          173.2278,
+          166.5427,
+          30.6219,
+          0.9465
+        ],
+        [
+          173.1761,
+          167.2516,
+          165.6085,
+          31.0088,
+          0.8906
+        ],
+        [
+          171.2492,
+          156.4503,
+          172.5202,
+          20.8825,
+          0.8441
+        ],
+        [
+          177.2045,
+          164.4113,
+          166.7578,
+          24.7432,
+          0.8797
+        ],
+        [
+          171.9912,
+          164.2057,
+          146.4741,
+          26.5227,
+          0.6683
+        ]
+      ]
+    },
+    {
+      "id": "step-2",
+      "label": "Angkat kaki sisi pertama",
+      "instruction": "Berbaring menyamping, topang kepala, lalu pegang kaki yang terangkat.",
+      "datasetStep": 2,
+      "illustrationId": "anantasana-step-2",
+      "cameraView": "back-left",
+      "holdMs": 8000,
+      "features": [
+        {
+          "id": "required-left-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            23,
+            25
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring menyamping, topang kepala, lalu pegang kaki yang terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring menyamping, topang kepala, lalu pegang kaki yang terangkat."
+        },
+        {
+          "id": "required-right-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            24,
+            26
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring menyamping, topang kepala, lalu pegang kaki yang terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring menyamping, topang kepala, lalu pegang kaki yang terangkat."
+        },
+        {
+          "id": "required-left-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            23,
+            25,
+            27
+          ],
+          "tolerance": 10.2,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring menyamping, topang kepala, lalu pegang kaki yang terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring menyamping, topang kepala, lalu pegang kaki yang terangkat."
+        },
+        {
+          "id": "required-right-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            24,
+            26,
+            28
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring menyamping, topang kepala, lalu pegang kaki yang terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring menyamping, topang kepala, lalu pegang kaki yang terangkat."
+        },
+        {
+          "id": "required-left-hand-head",
+          "type": "distanceRatio",
+          "landmarks": [
+            15,
+            7
+          ],
+          "scaleLandmarks": [
+            11,
+            23
+          ],
+          "tolerance": 0.2,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring menyamping, topang kepala, lalu pegang kaki yang terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring menyamping, topang kepala, lalu pegang kaki yang terangkat."
+        },
+        {
+          "id": "required-right-hand-head",
+          "type": "distanceRatio",
+          "landmarks": [
+            16,
+            8
+          ],
+          "scaleLandmarks": [
+            12,
+            24
+          ],
+          "tolerance": 0.2,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring menyamping, topang kepala, lalu pegang kaki yang terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring menyamping, topang kepala, lalu pegang kaki yang terangkat."
+        },
+        {
+          "id": "required-left-hand-ankle",
+          "type": "distanceRatio",
+          "landmarks": [
+            15,
+            27
+          ],
+          "scaleLandmarks": [
+            11,
+            23
+          ],
+          "tolerance": 0.3,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring menyamping, topang kepala, lalu pegang kaki yang terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring menyamping, topang kepala, lalu pegang kaki yang terangkat."
+        },
+        {
+          "id": "required-right-hand-ankle",
+          "type": "distanceRatio",
+          "landmarks": [
+            16,
+            28
+          ],
+          "scaleLandmarks": [
+            12,
+            24
+          ],
+          "tolerance": 0.2125,
+          "feedbackBelow": "Sesuaikan posisi. Berbaring menyamping, topang kepala, lalu pegang kaki yang terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Berbaring menyamping, topang kepala, lalu pegang kaki yang terangkat."
+        }
+      ],
+      "templates": [
+        [
+          63.7251,
+          160.4706,
+          175.4743,
+          174.5277,
+          1.2606,
+          0.1229,
+          0.9923,
+          2.4088
+        ],
+        [
+          59.2413,
+          159.4489,
+          177.0731,
+          172.6392,
+          1.3073,
+          0.5388,
+          0.7948,
+          2.4105
+        ],
+        [
+          63.194,
+          138.1014,
+          175.7165,
+          161.2316,
+          1.2713,
+          0.0503,
+          0.977,
+          1.8965
+        ],
+        [
+          59.775,
+          164.6946,
+          178.0415,
+          173.951,
+          1.2412,
+          0.2171,
+          0.7569,
+          2.4785
+        ],
+        [
+          64.4567,
+          149.6073,
+          169.1395,
+          172.2645,
+          1.2937,
+          0.0765,
+          1.0557,
+          2.225
+        ],
+        [
+          66.2437,
+          147.7464,
+          178.6389,
+          163.9284,
+          1.2804,
+          0.0922,
+          0.9455,
+          1.9694
+        ],
+        [
+          63.3788,
+          161.4868,
+          167.583,
+          175.1214,
+          1.2365,
+          0.188,
+          0.8436,
+          2.3749
+        ],
+        [
+          63.3963,
+          155.2555,
+          171.2862,
+          164.6057,
+          1.3157,
+          0.1451,
+          0.984,
+          2.3552
+        ],
+        [
+          65.9787,
+          157.0694,
+          174.5787,
+          175.6445,
+          1.3157,
+          0.1324,
+          1.0548,
+          2.3941
+        ]
+      ]
+    },
+    {
+      "id": "step-3",
+      "label": "Angkat kaki sisi lain",
+      "instruction": "Berbalik ke sisi lain, topang kepala, lalu pegang kaki yang kini terangkat.",
+      "datasetStep": 3,
+      "illustrationId": "anantasana-step-3",
+      "cameraView": "left-side",
+      "holdMs": 8000,
+      "features": [
+        {
+          "id": "required-left-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            23,
+            25
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berbalik ke sisi lain, topang kepala, lalu pegang kaki yang kini terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Berbalik ke sisi lain, topang kepala, lalu pegang kaki yang kini terangkat."
+        },
+        {
+          "id": "required-right-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            24,
+            26
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berbalik ke sisi lain, topang kepala, lalu pegang kaki yang kini terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Berbalik ke sisi lain, topang kepala, lalu pegang kaki yang kini terangkat."
+        },
+        {
+          "id": "required-left-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            23,
+            25,
+            27
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berbalik ke sisi lain, topang kepala, lalu pegang kaki yang kini terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Berbalik ke sisi lain, topang kepala, lalu pegang kaki yang kini terangkat."
+        },
+        {
+          "id": "required-right-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            24,
+            26,
+            28
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berbalik ke sisi lain, topang kepala, lalu pegang kaki yang kini terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Berbalik ke sisi lain, topang kepala, lalu pegang kaki yang kini terangkat."
+        },
+        {
+          "id": "required-left-hand-head",
+          "type": "distanceRatio",
+          "landmarks": [
+            15,
+            7
+          ],
+          "scaleLandmarks": [
+            11,
+            23
+          ],
+          "tolerance": 0.24,
+          "feedbackBelow": "Sesuaikan posisi. Berbalik ke sisi lain, topang kepala, lalu pegang kaki yang kini terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Berbalik ke sisi lain, topang kepala, lalu pegang kaki yang kini terangkat."
+        },
+        {
+          "id": "required-right-hand-head",
+          "type": "distanceRatio",
+          "landmarks": [
+            16,
+            8
+          ],
+          "scaleLandmarks": [
+            12,
+            24
+          ],
+          "tolerance": 0.2,
+          "feedbackBelow": "Sesuaikan posisi. Berbalik ke sisi lain, topang kepala, lalu pegang kaki yang kini terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Berbalik ke sisi lain, topang kepala, lalu pegang kaki yang kini terangkat."
+        },
+        {
+          "id": "required-left-hand-ankle",
+          "type": "distanceRatio",
+          "landmarks": [
+            15,
+            27
+          ],
+          "scaleLandmarks": [
+            11,
+            23
+          ],
+          "tolerance": 0.25,
+          "feedbackBelow": "Sesuaikan posisi. Berbalik ke sisi lain, topang kepala, lalu pegang kaki yang kini terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Berbalik ke sisi lain, topang kepala, lalu pegang kaki yang kini terangkat."
+        },
+        {
+          "id": "required-right-hand-ankle",
+          "type": "distanceRatio",
+          "landmarks": [
+            16,
+            28
+          ],
+          "scaleLandmarks": [
+            12,
+            24
+          ],
+          "tolerance": 0.25,
+          "feedbackBelow": "Sesuaikan posisi. Berbalik ke sisi lain, topang kepala, lalu pegang kaki yang kini terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Berbalik ke sisi lain, topang kepala, lalu pegang kaki yang kini terangkat."
+        }
+      ],
+      "templates": [
+        [
+          160.5553,
+          76.6389,
+          161.7759,
+          165.2297,
+          0.195,
+          1.456,
+          2.5166,
+          0.5715
+        ],
+        [
+          152.215,
+          94.2419,
+          130.2955,
+          166.0917,
+          0.6167,
+          1.3822,
+          2.4282,
+          1.1892
+        ],
+        [
+          158.881,
+          72.2084,
+          162.2533,
+          170.4473,
+          0.1697,
+          1.438,
+          2.4813,
+          0.5627
+        ],
+        [
+          156.794,
+          79.2772,
+          160.8495,
+          166.9361,
+          0.1281,
+          1.4532,
+          2.4219,
+          0.6443
+        ],
+        [
+          159.0928,
+          72.2291,
+          161.8493,
+          169.1393,
+          0.174,
+          1.3948,
+          2.5281,
+          0.586
+        ]
+      ]
+    },
+    {
+      "id": "step-4",
+      "label": "Kembali telentang",
+      "instruction": "Kembali telentang dengan kaki memanjang sedikit terbuka dan lengan rileks di samping.",
+      "datasetStep": 4,
+      "illustrationId": "anantasana-step-4",
+      "cameraView": "back",
+      "holdMs": 4000,
+      "features": [
+        {
+          "id": "required-left-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            23,
+            25
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Kembali telentang dengan kaki memanjang sedikit terbuka dan lengan rileks di samping.",
+          "feedbackAbove": "Sesuaikan posisi. Kembali telentang dengan kaki memanjang sedikit terbuka dan lengan rileks di samping."
+        },
+        {
+          "id": "required-right-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            24,
+            26
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Kembali telentang dengan kaki memanjang sedikit terbuka dan lengan rileks di samping.",
+          "feedbackAbove": "Sesuaikan posisi. Kembali telentang dengan kaki memanjang sedikit terbuka dan lengan rileks di samping."
+        },
+        {
+          "id": "required-left-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Kembali telentang dengan kaki memanjang sedikit terbuka dan lengan rileks di samping.",
+          "feedbackAbove": "Sesuaikan posisi. Kembali telentang dengan kaki memanjang sedikit terbuka dan lengan rileks di samping."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Kembali telentang dengan kaki memanjang sedikit terbuka dan lengan rileks di samping.",
+          "feedbackAbove": "Sesuaikan posisi. Kembali telentang dengan kaki memanjang sedikit terbuka dan lengan rileks di samping."
+        },
+        {
+          "id": "required-left-ankle-gap",
+          "type": "distanceRatio",
+          "landmarks": [
+            27,
+            28
+          ],
+          "scaleLandmarks": [
+            23,
+            24
+          ],
+          "tolerance": 0.22,
+          "feedbackBelow": "Sesuaikan posisi. Kembali telentang dengan kaki memanjang sedikit terbuka dan lengan rileks di samping.",
+          "feedbackAbove": "Sesuaikan posisi. Kembali telentang dengan kaki memanjang sedikit terbuka dan lengan rileks di samping."
+        },
+        {
+          "id": "required-left-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            23,
+            25,
+            27
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Kembali telentang dengan kaki memanjang sedikit terbuka dan lengan rileks di samping.",
+          "feedbackAbove": "Sesuaikan posisi. Kembali telentang dengan kaki memanjang sedikit terbuka dan lengan rileks di samping."
+        },
+        {
+          "id": "required-left-hand-gap",
+          "type": "distanceRatio",
+          "landmarks": [
+            15,
+            16
+          ],
+          "scaleLandmarks": [
+            11,
+            12
+          ],
+          "tolerance": 0.2,
+          "feedbackBelow": "Sesuaikan posisi. Kembali telentang dengan kaki memanjang sedikit terbuka dan lengan rileks di samping.",
+          "feedbackAbove": "Sesuaikan posisi. Kembali telentang dengan kaki memanjang sedikit terbuka dan lengan rileks di samping."
+        }
+      ],
+      "templates": [
+        [
+          168.4157,
+          162.5014,
+          93.1031,
+          97.5375,
+          2.0524,
+          148.3962,
+          2.6155
+        ],
+        [
+          146.4368,
+          137.3677,
+          27.8555,
+          44.3196,
+          6.7767,
+          163.7473,
+          2.068
+        ],
+        [
+          158.5189,
+          161.8584,
+          33.5,
+          47.6531,
+          2.2632,
+          149.3449,
+          2.1413
+        ],
+        [
+          120.9309,
+          156.6417,
+          125.2156,
+          76.3514,
+          1.8134,
+          124.2948,
+          3.0373
+        ],
+        [
+          165.2462,
+          164.327,
+          99.3764,
+          78.4173,
+          2.0543,
+          157.3248,
+          2.8533
+        ],
+        [
+          176.7215,
+          159.6843,
+          37.2336,
+          65.3288,
+          2.213,
+          145.1601,
+          2.2962
+        ],
+        [
+          155.5445,
+          165.864,
+          102.4599,
+          96.3265,
+          1.8893,
+          149.3088,
+          2.7921
+        ],
+        [
+          169.4139,
+          164.2299,
+          35.9229,
+          63.8622,
+          2.1827,
+          150.273,
+          2.4361
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 1,
+  "asanaId": "kati-chakrasana",
+  "name": "Kati Chakrasana",
+  "cameraView": "front",
+  "minVisibility": 0.6,
+  "steps": [
+    {
+      "id": "step-1",
+      "label": "Berdiri awal",
+      "instruction": "Berdiri dengan badan menghadap ke depan dan kedua lengan di sisi badan.",
+      "datasetStep": 1,
+      "illustrationId": "kati-chakrasana-step-1",
+      "cameraView": "front",
+      "holdMs": 3000,
+      "features": [
+        {
+          "id": "required-left-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berdiri dengan badan menghadap ke depan dan kedua lengan di sisi badan.",
+          "feedbackAbove": "Sesuaikan posisi. Berdiri dengan badan menghadap ke depan dan kedua lengan di sisi badan."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berdiri dengan badan menghadap ke depan dan kedua lengan di sisi badan.",
+          "feedbackAbove": "Sesuaikan posisi. Berdiri dengan badan menghadap ke depan dan kedua lengan di sisi badan."
+        },
+        {
+          "id": "required-left-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            23,
+            25,
+            27
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berdiri dengan badan menghadap ke depan dan kedua lengan di sisi badan.",
+          "feedbackAbove": "Sesuaikan posisi. Berdiri dengan badan menghadap ke depan dan kedua lengan di sisi badan."
+        },
+        {
+          "id": "required-left-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            23,
+            25
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berdiri dengan badan menghadap ke depan dan kedua lengan di sisi badan.",
+          "feedbackAbove": "Sesuaikan posisi. Berdiri dengan badan menghadap ke depan dan kedua lengan di sisi badan."
+        },
+        {
+          "id": "ankle-spacing",
+          "type": "distanceRatio",
+          "landmarks": [
+            27,
+            28
+          ],
+          "scaleLandmarks": [
+            23,
+            24
+          ],
+          "tolerance": 0.24,
+          "feedbackBelow": "Beri sedikit jarak pada kedua kaki sesuai posisi tahap ini.",
+          "feedbackAbove": "Dekatkan kedua kaki sesuai posisi tahap ini."
+        }
+      ],
+      "templates": [
+        [
+          19.2568,
+          22.9705,
+          155.6858,
+          168.0158,
+          0.3532
+        ],
+        [
+          11.1627,
+          23.3389,
+          155.4045,
+          171.7293,
+          0.4456
+        ],
+        [
+          22.6081,
+          16.212,
+          162.0019,
+          170.7342,
+          0.4696
+        ],
+        [
+          14.2236,
+          21.8499,
+          162.1643,
+          169.9851,
+          0.4104
+        ],
+        [
+          17.1878,
+          26.7537,
+          152.7399,
+          166.9342,
+          0.3352
+        ]
+      ]
+    },
+    {
+      "id": "step-2",
+      "label": "Lengan ke depan",
+      "instruction": "Angkat kedua lengan lurus ke depan setinggi bahu.",
+      "datasetStep": 2,
+      "illustrationId": "kati-chakrasana-step-2",
+      "cameraView": "front",
+      "holdMs": 5000,
+      "features": [
+        {
+          "id": "required-left-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 18.0,
+          "feedbackBelow": "Sesuaikan posisi. Angkat kedua lengan lurus ke depan setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat kedua lengan lurus ke depan setinggi bahu."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 18.0,
+          "feedbackBelow": "Sesuaikan posisi. Angkat kedua lengan lurus ke depan setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat kedua lengan lurus ke depan setinggi bahu."
+        },
+        {
+          "id": "required-left-arm-front",
+          "type": "angleDegrees",
+          "landmarks": [
+            15,
+            7,
+            0
+          ],
+          "tolerance": 18.0,
+          "feedbackBelow": "Arahkan tangan kiri ke depan tubuh, setinggi bahu.",
+          "feedbackAbove": "Arahkan tangan kiri ke depan tubuh, setinggi bahu."
+        },
+        {
+          "id": "required-right-arm-front",
+          "type": "angleDegrees",
+          "landmarks": [
+            16,
+            8,
+            0
+          ],
+          "tolerance": 18.0,
+          "feedbackBelow": "Arahkan tangan kanan ke depan tubuh, setinggi bahu.",
+          "feedbackAbove": "Arahkan tangan kanan ke depan tubuh, setinggi bahu."
+        },
+        {
+          "id": "required-left-elbow",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            13,
+            15
+          ],
+          "tolerance": 22.0,
+          "feedbackBelow": "Sesuaikan posisi. Angkat kedua lengan lurus ke depan setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Angkat kedua lengan lurus ke depan setinggi bahu."
+        }
+      ],
+      "templates": [
+        [
+          97.5859,
+          91.9728,
+          37.2393,
+          51.3267,
+          163.0047
+        ],
+        [
+          93.4052,
+          89.5941,
+          46.9518,
+          50.9056,
+          157.0487
+        ],
+        [
+          93.8771,
+          99.3867,
+          32.1853,
+          43.309,
+          162.9972
+        ],
+        [
+          94.5368,
+          98.1962,
+          40.962,
+          47.3271,
+          163.6136
+        ],
+        [
+          91.6787,
+          92.9442,
+          32.9928,
+          49.0698,
+          164.4147
+        ]
+      ]
+    },
+    {
+      "id": "step-3",
+      "label": "Putaran pertama",
+      "instruction": "Putar badan dengan kaki tetap menapak. Rentangkan satu lengan setinggi bahu dan arahkan lengan lainnya mengikuti putaran.",
+      "datasetStep": 3,
+      "illustrationId": "kati-chakrasana-step-3",
+      "cameraView": "front",
+      "holdMs": 8000,
+      "features": [
+        {
+          "id": "required-left-twist",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            23,
+            24
+          ],
+          "tolerance": 10.0,
+          "feedbackBelow": "Sesuaikan posisi. Putar badan dengan kaki tetap menapak. Rentangkan satu lengan setinggi bahu dan arahkan lengan lainnya mengikuti putaran.",
+          "feedbackAbove": "Sesuaikan posisi. Putar badan dengan kaki tetap menapak. Rentangkan satu lengan setinggi bahu dan arahkan lengan lainnya mengikuti putaran."
+        },
+        {
+          "id": "required-right-twist",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            24,
+            23
+          ],
+          "tolerance": 10.0,
+          "feedbackBelow": "Sesuaikan posisi. Putar badan dengan kaki tetap menapak. Rentangkan satu lengan setinggi bahu dan arahkan lengan lainnya mengikuti putaran.",
+          "feedbackAbove": "Sesuaikan posisi. Putar badan dengan kaki tetap menapak. Rentangkan satu lengan setinggi bahu dan arahkan lengan lainnya mengikuti putaran."
+        },
+        {
+          "id": "required-left-arm-side",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            12
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Putar badan dengan kaki tetap menapak. Rentangkan satu lengan setinggi bahu dan arahkan lengan lainnya mengikuti putaran.",
+          "feedbackAbove": "Sesuaikan posisi. Putar badan dengan kaki tetap menapak. Rentangkan satu lengan setinggi bahu dan arahkan lengan lainnya mengikuti putaran."
+        },
+        {
+          "id": "required-right-arm-side",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            11
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Putar badan dengan kaki tetap menapak. Rentangkan satu lengan setinggi bahu dan arahkan lengan lainnya mengikuti putaran.",
+          "feedbackAbove": "Sesuaikan posisi. Putar badan dengan kaki tetap menapak. Rentangkan satu lengan setinggi bahu dan arahkan lengan lainnya mengikuti putaran."
+        },
+        {
+          "id": "required-left-elbow",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            13,
+            15
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Putar badan dengan kaki tetap menapak. Rentangkan satu lengan setinggi bahu dan arahkan lengan lainnya mengikuti putaran.",
+          "feedbackAbove": "Sesuaikan posisi. Putar badan dengan kaki tetap menapak. Rentangkan satu lengan setinggi bahu dan arahkan lengan lainnya mengikuti putaran."
+        },
+        {
+          "id": "required-right-elbow",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            14,
+            16
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Putar badan dengan kaki tetap menapak. Rentangkan satu lengan setinggi bahu dan arahkan lengan lainnya mengikuti putaran.",
+          "feedbackAbove": "Sesuaikan posisi. Putar badan dengan kaki tetap menapak. Rentangkan satu lengan setinggi bahu dan arahkan lengan lainnya mengikuti putaran."
+        },
+        {
+          "id": "required-left-cross-wrist",
+          "type": "distanceRatio",
+          "landmarks": [
+            15,
+            12
+          ],
+          "scaleLandmarks": [
+            11,
+            12
+          ],
+          "tolerance": 0.2,
+          "feedbackBelow": "Sesuaikan posisi. Putar badan dengan kaki tetap menapak. Rentangkan satu lengan setinggi bahu dan arahkan lengan lainnya mengikuti putaran.",
+          "feedbackAbove": "Sesuaikan posisi. Putar badan dengan kaki tetap menapak. Rentangkan satu lengan setinggi bahu dan arahkan lengan lainnya mengikuti putaran."
+        },
+        {
+          "id": "required-right-cross-wrist",
+          "type": "distanceRatio",
+          "landmarks": [
+            16,
+            11
+          ],
+          "scaleLandmarks": [
+            12,
+            11
+          ],
+          "tolerance": 0.2,
+          "feedbackBelow": "Sesuaikan posisi. Putar badan dengan kaki tetap menapak. Rentangkan satu lengan setinggi bahu dan arahkan lengan lainnya mengikuti putaran.",
+          "feedbackAbove": "Sesuaikan posisi. Putar badan dengan kaki tetap menapak. Rentangkan satu lengan setinggi bahu dan arahkan lengan lainnya mengikuti putaran."
+        }
+      ],
+      "templates": [
+        [
+          95.6376,
+          96.2279,
+          108.0433,
+          166.2824,
+          116.5964,
+          153.3622,
+          1.2939,
+          2.1735
+        ],
+        [
+          94.0113,
+          94.53,
+          83.1299,
+          132.4673,
+          127.0613,
+          155.4836,
+          1.1917,
+          2.139
+        ],
+        [
+          95.352,
+          94.34,
+          85.5953,
+          173.3957,
+          130.3739,
+          148.4481,
+          1.3251,
+          2.2064
+        ],
+        [
+          91.9199,
+          99.3665,
+          113.843,
+          167.8303,
+          95.8475,
+          157.9466,
+          1.189,
+          2.3755
+        ],
+        [
+          96.8416,
+          91.6478,
+          80.889,
+          154.4709,
+          128.0521,
+          141.8893,
+          1.2568,
+          2.1866
+        ],
+        [
+          93.0565,
+          94.7789,
+          88.3854,
+          162.1046,
+          137.6978,
+          146.4044,
+          1.4777,
+          2.2212
+        ],
+        [
+          93.4275,
+          93.863,
+          84.0439,
+          139.4563,
+          131.6202,
+          144.2432,
+          1.2601,
+          2.0301
+        ],
+        [
+          86.8749,
+          105.935,
+          109.3854,
+          167.1248,
+          106.9921,
+          164.1316,
+          1.2252,
+          2.3167
+        ],
+        [
+          93.0005,
+          99.9529,
+          113.6809,
+          165.8975,
+          106.1569,
+          153.4346,
+          1.2554,
+          2.3198
+        ],
+        [
+          94.2703,
+          98.695,
+          105.6783,
+          168.0212,
+          113.2886,
+          162.2283,
+          1.257,
+          2.3511
+        ],
+        [
+          93.6752,
+          93.651,
+          87.8938,
+          156.9539,
+          136.4388,
+          143.722,
+          1.4258,
+          2.0869
+        ],
+        [
+          96.1444,
+          95.1033,
+          106.876,
+          172.4879,
+          119.9153,
+          149.4524,
+          1.3501,
+          2.1577
+        ]
+      ]
+    },
+    {
+      "id": "step-4",
+      "label": "Putaran sisi lain",
+      "instruction": "Putar badan ke sisi lainnya dengan kaki tetap menapak. Ikuti putaran dengan kedua lengan.",
+      "datasetStep": 4,
+      "illustrationId": "kati-chakrasana-step-4",
+      "cameraView": "front",
+      "holdMs": 8000,
+      "features": [
+        {
+          "id": "required-left-twist",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            23,
+            24
+          ],
+          "tolerance": 10.0,
+          "feedbackBelow": "Sesuaikan posisi. Putar badan ke sisi lainnya dengan kaki tetap menapak. Ikuti putaran dengan kedua lengan.",
+          "feedbackAbove": "Sesuaikan posisi. Putar badan ke sisi lainnya dengan kaki tetap menapak. Ikuti putaran dengan kedua lengan."
+        },
+        {
+          "id": "required-right-twist",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            24,
+            23
+          ],
+          "tolerance": 10.0,
+          "feedbackBelow": "Sesuaikan posisi. Putar badan ke sisi lainnya dengan kaki tetap menapak. Ikuti putaran dengan kedua lengan.",
+          "feedbackAbove": "Sesuaikan posisi. Putar badan ke sisi lainnya dengan kaki tetap menapak. Ikuti putaran dengan kedua lengan."
+        },
+        {
+          "id": "required-left-arm-side",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            12
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Putar badan ke sisi lainnya dengan kaki tetap menapak. Ikuti putaran dengan kedua lengan.",
+          "feedbackAbove": "Sesuaikan posisi. Putar badan ke sisi lainnya dengan kaki tetap menapak. Ikuti putaran dengan kedua lengan."
+        },
+        {
+          "id": "required-right-arm-side",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            11
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Putar badan ke sisi lainnya dengan kaki tetap menapak. Ikuti putaran dengan kedua lengan.",
+          "feedbackAbove": "Sesuaikan posisi. Putar badan ke sisi lainnya dengan kaki tetap menapak. Ikuti putaran dengan kedua lengan."
+        },
+        {
+          "id": "required-left-elbow",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            13,
+            15
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Putar badan ke sisi lainnya dengan kaki tetap menapak. Ikuti putaran dengan kedua lengan.",
+          "feedbackAbove": "Sesuaikan posisi. Putar badan ke sisi lainnya dengan kaki tetap menapak. Ikuti putaran dengan kedua lengan."
+        },
+        {
+          "id": "required-right-elbow",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            14,
+            16
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Putar badan ke sisi lainnya dengan kaki tetap menapak. Ikuti putaran dengan kedua lengan.",
+          "feedbackAbove": "Sesuaikan posisi. Putar badan ke sisi lainnya dengan kaki tetap menapak. Ikuti putaran dengan kedua lengan."
+        },
+        {
+          "id": "required-left-cross-wrist",
+          "type": "distanceRatio",
+          "landmarks": [
+            15,
+            12
+          ],
+          "scaleLandmarks": [
+            11,
+            12
+          ],
+          "tolerance": 0.2,
+          "feedbackBelow": "Sesuaikan posisi. Putar badan ke sisi lainnya dengan kaki tetap menapak. Ikuti putaran dengan kedua lengan.",
+          "feedbackAbove": "Sesuaikan posisi. Putar badan ke sisi lainnya dengan kaki tetap menapak. Ikuti putaran dengan kedua lengan."
+        },
+        {
+          "id": "required-right-cross-wrist",
+          "type": "distanceRatio",
+          "landmarks": [
+            16,
+            11
+          ],
+          "scaleLandmarks": [
+            12,
+            11
+          ],
+          "tolerance": 0.2,
+          "feedbackBelow": "Sesuaikan posisi. Putar badan ke sisi lainnya dengan kaki tetap menapak. Ikuti putaran dengan kedua lengan.",
+          "feedbackAbove": "Sesuaikan posisi. Putar badan ke sisi lainnya dengan kaki tetap menapak. Ikuti putaran dengan kedua lengan."
+        }
+      ],
+      "templates": [
+        [
+          101.9354,
+          88.0274,
+          159.5273,
+          107.343,
+          164.7972,
+          122.8075,
+          2.253,
+          1.279
+        ],
+        [
+          88.3036,
+          100.41,
+          114.8524,
+          72.8544,
+          145.7677,
+          140.7407,
+          1.7507,
+          1.0434
+        ],
+        [
+          94.5749,
+          96.4665,
+          131.4184,
+          107.0353,
+          167.9225,
+          122.1805,
+          1.9746,
+          1.3526
+        ],
+        [
+          100.4411,
+          90.9971,
+          166.8287,
+          131.18,
+          162.8595,
+          101.8656,
+          2.3459,
+          1.4746
+        ],
+        [
+          93.0466,
+          95.4344,
+          118.2403,
+          85.1861,
+          161.3602,
+          134.2577,
+          1.8824,
+          1.1912
+        ],
+        [
+          98.5906,
+          92.4381,
+          163.8601,
+          123.6026,
+          161.7258,
+          99.4967,
+          2.3769,
+          1.262
+        ],
+        [
+          97.9535,
+          91.7017,
+          153.4513,
+          115.9552,
+          167.5828,
+          111.6588,
+          2.2573,
+          1.3384
+        ],
+        [
+          100.643,
+          90.2581,
+          168.2361,
+          125.6695,
+          160.8642,
+          99.0825,
+          2.5081,
+          1.2869
+        ],
+        [
+          95.2215,
+          94.1106,
+          124.1859,
+          86.3975,
+          155.1525,
+          133.4929,
+          1.9855,
+          1.2064
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "asanaId": "vajrasana",
+  "name": "Vajrasana",
+  "cameraView": "front-left",
+  "minVisibility": 0.6,
+  "steps": [
+    {
+      "id": "step-1",
+      "label": "Duduk dengan kaki lurus",
+      "instruction": "Duduk tegak dengan kedua kaki lurus ke depan.",
+      "datasetStep": 1,
+      "illustrationId": "vajrasana-step-1",
+      "cameraView": "front-left",
+      "holdMs": 4000,
+      "features": [
+        {
+          "id": "required-left-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            23,
+            25
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Duduk tegak dengan kedua kaki lurus ke depan.",
+          "feedbackAbove": "Sesuaikan posisi. Duduk tegak dengan kedua kaki lurus ke depan."
+        },
+        {
+          "id": "required-left-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            23,
+            25,
+            27
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Duduk tegak dengan kedua kaki lurus ke depan.",
+          "feedbackAbove": "Sesuaikan posisi. Duduk tegak dengan kedua kaki lurus ke depan."
+        },
+        {
+          "id": "required-left-heel-seat",
+          "type": "distanceRatio",
+          "landmarks": [
+            23,
+            27
+          ],
+          "scaleLandmarks": [
+            11,
+            23
+          ],
+          "tolerance": 0.22,
+          "feedbackBelow": "Sesuaikan posisi. Duduk tegak dengan kedua kaki lurus ke depan.",
+          "feedbackAbove": "Sesuaikan posisi. Duduk tegak dengan kedua kaki lurus ke depan."
+        },
+        {
+          "id": "required-left-hand-hip",
+          "type": "distanceRatio",
+          "landmarks": [
+            15,
+            23
+          ],
+          "scaleLandmarks": [
+            11,
+            23
+          ],
+          "tolerance": 0.2,
+          "feedbackBelow": "Sesuaikan posisi. Duduk tegak dengan kedua kaki lurus ke depan.",
+          "feedbackAbove": "Sesuaikan posisi. Duduk tegak dengan kedua kaki lurus ke depan."
+        }
+      ],
+      "templates": [
+        [
+          99.9368,
+          154.7849,
+          1.5239,
+          0.3984
+        ],
+        [
+          97.6624,
+          169.1963,
+          1.8687,
+          0.3205
+        ]
+      ]
+    },
+    {
+      "id": "step-2",
+      "label": "Duduk di atas tumit",
+      "instruction": "Tekuk kedua lutut dan duduk di atas tumit dengan badan tegak.",
+      "datasetStep": 2,
+      "illustrationId": "vajrasana-step-2",
+      "cameraView": "front-left",
+      "holdMs": 15000,
+      "features": [
+        {
+          "id": "required-left-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            23,
+            25
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Tekuk kedua lutut dan duduk di atas tumit dengan badan tegak.",
+          "feedbackAbove": "Sesuaikan posisi. Tekuk kedua lutut dan duduk di atas tumit dengan badan tegak."
+        },
+        {
+          "id": "required-left-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            23,
+            25,
+            27
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Tekuk kedua lutut dan duduk di atas tumit dengan badan tegak.",
+          "feedbackAbove": "Sesuaikan posisi. Tekuk kedua lutut dan duduk di atas tumit dengan badan tegak."
+        },
+        {
+          "id": "required-left-heel-seat",
+          "type": "distanceRatio",
+          "landmarks": [
+            23,
+            27
+          ],
+          "scaleLandmarks": [
+            11,
+            23
+          ],
+          "tolerance": 0.22,
+          "feedbackBelow": "Sesuaikan posisi. Tekuk kedua lutut dan duduk di atas tumit dengan badan tegak.",
+          "feedbackAbove": "Sesuaikan posisi. Tekuk kedua lutut dan duduk di atas tumit dengan badan tegak."
+        },
+        {
+          "id": "required-left-hand-knee",
+          "type": "distanceRatio",
+          "landmarks": [
+            15,
+            25
+          ],
+          "scaleLandmarks": [
+            11,
+            23
+          ],
+          "tolerance": 0.25,
+          "feedbackBelow": "Sesuaikan posisi. Tekuk kedua lutut dan duduk di atas tumit dengan badan tegak.",
+          "feedbackAbove": "Sesuaikan posisi. Tekuk kedua lutut dan duduk di atas tumit dengan badan tegak."
+        }
+      ],
+      "templates": [
+        [
+          127.7951,
+          34.8142,
+          0.6435,
+          0.9168
+        ]
+      ]
+    }
+  ]
+}

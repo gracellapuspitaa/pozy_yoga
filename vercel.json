@@ -1,0 +1,8 @@
+{
+  "framework": "vite",
+  "rewrites": [
+    { "source": "/latihan/:path*", "destination": "/index.html" },
+    { "source": "/profil", "destination": "/index.html" },
+    { "source": "/tentang", "destination": "/index.html" }
+  ]
+}

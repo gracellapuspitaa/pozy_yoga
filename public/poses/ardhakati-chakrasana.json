@@ -1,0 +1,888 @@
+{
+  "schemaVersion": 1,
+  "asanaId": "ardhakati-chakrasana",
+  "name": "Ardhakati Chakrasana",
+  "cameraView": "front-left",
+  "minVisibility": 0.6,
+  "steps": [
+    {
+      "id": "step-1",
+      "label": "Lengan ke samping",
+      "instruction": "Berdiri tegak dan rentangkan satu lengan ke samping setinggi bahu.",
+      "datasetStep": 1,
+      "illustrationId": "ardhakati-chakrasana-step-1",
+      "cameraView": "back-left",
+      "holdMs": 4000,
+      "features": [
+        {
+          "id": "required-left-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berdiri tegak dan rentangkan satu lengan ke samping setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Berdiri tegak dan rentangkan satu lengan ke samping setinggi bahu."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berdiri tegak dan rentangkan satu lengan ke samping setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Berdiri tegak dan rentangkan satu lengan ke samping setinggi bahu."
+        },
+        {
+          "id": "required-left-bend",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            11,
+            23
+          ],
+          "tolerance": 10.0,
+          "feedbackBelow": "Sesuaikan posisi. Berdiri tegak dan rentangkan satu lengan ke samping setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Berdiri tegak dan rentangkan satu lengan ke samping setinggi bahu."
+        },
+        {
+          "id": "required-right-bend",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            12,
+            24
+          ],
+          "tolerance": 10.0,
+          "feedbackBelow": "Sesuaikan posisi. Berdiri tegak dan rentangkan satu lengan ke samping setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Berdiri tegak dan rentangkan satu lengan ke samping setinggi bahu."
+        },
+        {
+          "id": "required-left-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            23,
+            25,
+            27
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berdiri tegak dan rentangkan satu lengan ke samping setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Berdiri tegak dan rentangkan satu lengan ke samping setinggi bahu."
+        },
+        {
+          "id": "required-left-arm-side",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            12
+          ],
+          "tolerance": 14.399999999999999,
+          "feedbackBelow": "Sesuaikan posisi. Berdiri tegak dan rentangkan satu lengan ke samping setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Berdiri tegak dan rentangkan satu lengan ke samping setinggi bahu."
+        },
+        {
+          "id": "required-right-arm-side",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            11
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Berdiri tegak dan rentangkan satu lengan ke samping setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Berdiri tegak dan rentangkan satu lengan ke samping setinggi bahu."
+        }
+      ],
+      "templates": [
+        [
+          85.9626,
+          99.717,
+          90.0209,
+          71.6438,
+          167.256,
+          173.458,
+          161.818
+        ],
+        [
+          88.9368,
+          99.9824,
+          88.6967,
+          72.396,
+          165.0138,
+          169.6504,
+          170.5575
+        ],
+        [
+          88.7173,
+          104.0934,
+          89.9478,
+          73.2753,
+          164.8066,
+          164.9416,
+          163.2695
+        ],
+        [
+          90.4247,
+          93.7388,
+          84.2819,
+          77.7006,
+          165.0185,
+          171.8546,
+          161.7161
+        ],
+        [
+          92.3018,
+          100.2393,
+          86.8462,
+          74.516,
+          165.4516,
+          175.23,
+          169.7601
+        ],
+        [
+          92.7701,
+          97.6736,
+          85.3238,
+          76.1408,
+          165.3059,
+          176.1527,
+          161.3997
+        ],
+        [
+          87.849,
+          100.465,
+          91.9948,
+          71.2425,
+          164.3618,
+          164.7791,
+          165.8628
+        ],
+        [
+          86.7586,
+          100.6099,
+          89.062,
+          74.6033,
+          164.1688,
+          168.0146,
+          169.1609
+        ]
+      ]
+    },
+    {
+      "id": "step-2",
+      "label": "Angkat lengan",
+      "instruction": "Arahkan lengan yang direntangkan lurus ke atas, dengan badan tetap tegak.",
+      "datasetStep": 2,
+      "illustrationId": "ardhakati-chakrasana-step-2",
+      "cameraView": "left-side",
+      "holdMs": 5000,
+      "features": [
+        {
+          "id": "required-left-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Arahkan lengan yang direntangkan lurus ke atas, dengan badan tetap tegak.",
+          "feedbackAbove": "Sesuaikan posisi. Arahkan lengan yang direntangkan lurus ke atas, dengan badan tetap tegak."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Arahkan lengan yang direntangkan lurus ke atas, dengan badan tetap tegak.",
+          "feedbackAbove": "Sesuaikan posisi. Arahkan lengan yang direntangkan lurus ke atas, dengan badan tetap tegak."
+        },
+        {
+          "id": "required-left-bend",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            11,
+            23
+          ],
+          "tolerance": 10.0,
+          "feedbackBelow": "Sesuaikan posisi. Arahkan lengan yang direntangkan lurus ke atas, dengan badan tetap tegak.",
+          "feedbackAbove": "Sesuaikan posisi. Arahkan lengan yang direntangkan lurus ke atas, dengan badan tetap tegak."
+        },
+        {
+          "id": "required-right-bend",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            12,
+            24
+          ],
+          "tolerance": 10.0,
+          "feedbackBelow": "Sesuaikan posisi. Arahkan lengan yang direntangkan lurus ke atas, dengan badan tetap tegak.",
+          "feedbackAbove": "Sesuaikan posisi. Arahkan lengan yang direntangkan lurus ke atas, dengan badan tetap tegak."
+        },
+        {
+          "id": "required-left-wrist-rise",
+          "type": "angleDegrees",
+          "landmarks": [
+            15,
+            11,
+            23
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Arahkan lengan yang direntangkan lurus ke atas, dengan badan tetap tegak.",
+          "feedbackAbove": "Sesuaikan posisi. Arahkan lengan yang direntangkan lurus ke atas, dengan badan tetap tegak."
+        },
+        {
+          "id": "required-right-wrist-rise",
+          "type": "angleDegrees",
+          "landmarks": [
+            16,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Arahkan lengan yang direntangkan lurus ke atas, dengan badan tetap tegak.",
+          "feedbackAbove": "Sesuaikan posisi. Arahkan lengan yang direntangkan lurus ke atas, dengan badan tetap tegak."
+        }
+      ],
+      "templates": [
+        [
+          27.1924,
+          156.9785,
+          99.5421,
+          67.6792,
+          22.2324,
+          161.9866
+        ],
+        [
+          25.3387,
+          155.2194,
+          115.8837,
+          57.1747,
+          21.4197,
+          153.8432
+        ],
+        [
+          19.3066,
+          158.841,
+          98.3728,
+          68.6277,
+          11.1396,
+          162.6633
+        ],
+        [
+          26.0194,
+          157.1454,
+          102.1982,
+          65.7477,
+          21.4489,
+          156.3968
+        ],
+        [
+          25.5659,
+          152.2148,
+          95.8496,
+          70.6751,
+          19.9339,
+          156.438
+        ],
+        [
+          21.8914,
+          158.5455,
+          101.0118,
+          66.9446,
+          15.5832,
+          161.8848
+        ],
+        [
+          23.7583,
+          159.7353,
+          99.1134,
+          69.0094,
+          18.0398,
+          162.9742
+        ]
+      ]
+    },
+    {
+      "id": "step-3",
+      "label": "Condong ke samping",
+      "instruction": "Condongkan badan menjauhi lengan yang terangkat, dengan lengan mengikuti lengkung badan.",
+      "datasetStep": 3,
+      "illustrationId": "ardhakati-chakrasana-step-3",
+      "cameraView": "front-left",
+      "holdMs": 10000,
+      "features": [
+        {
+          "id": "required-left-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang terangkat, dengan lengan mengikuti lengkung badan.",
+          "feedbackAbove": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang terangkat, dengan lengan mengikuti lengkung badan."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang terangkat, dengan lengan mengikuti lengkung badan.",
+          "feedbackAbove": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang terangkat, dengan lengan mengikuti lengkung badan."
+        },
+        {
+          "id": "required-left-bend",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            11,
+            23
+          ],
+          "tolerance": 10.0,
+          "feedbackBelow": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang terangkat, dengan lengan mengikuti lengkung badan.",
+          "feedbackAbove": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang terangkat, dengan lengan mengikuti lengkung badan."
+        },
+        {
+          "id": "required-right-bend",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            12,
+            24
+          ],
+          "tolerance": 10.0,
+          "feedbackBelow": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang terangkat, dengan lengan mengikuti lengkung badan.",
+          "feedbackAbove": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang terangkat, dengan lengan mengikuti lengkung badan."
+        },
+        {
+          "id": "required-left-wrist-rise",
+          "type": "angleDegrees",
+          "landmarks": [
+            15,
+            11,
+            23
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang terangkat, dengan lengan mengikuti lengkung badan.",
+          "feedbackAbove": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang terangkat, dengan lengan mengikuti lengkung badan."
+        },
+        {
+          "id": "required-right-wrist-rise",
+          "type": "angleDegrees",
+          "landmarks": [
+            16,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang terangkat, dengan lengan mengikuti lengkung badan.",
+          "feedbackAbove": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang terangkat, dengan lengan mengikuti lengkung badan."
+        }
+      ],
+      "templates": [
+        [
+          39.3905,
+          143.1553,
+          105.6814,
+          63.8079,
+          33.099,
+          151.5232
+        ],
+        [
+          30.724,
+          165.4077,
+          104.6018,
+          65.1904,
+          31.4642,
+          171.5362
+        ],
+        [
+          58.6731,
+          123.4813,
+          98.7629,
+          69.6833,
+          53.2834,
+          133.4152
+        ],
+        [
+          54.3893,
+          134.3476,
+          101.5761,
+          63.7118,
+          51.6389,
+          148.8143
+        ],
+        [
+          34.3257,
+          156.9915,
+          105.6385,
+          63.7604,
+          32.6052,
+          158.6526
+        ],
+        [
+          40.5832,
+          146.7854,
+          103.1288,
+          64.4039,
+          35.8377,
+          156.0086
+        ],
+        [
+          58.228,
+          122.9756,
+          99.6885,
+          66.7184,
+          50.7515,
+          132.9577
+        ]
+      ]
+    },
+    {
+      "id": "step-4",
+      "label": "Angkat lengan sisi lain",
+      "instruction": "Kembali tegak dan angkat lengan sisi lainnya lurus ke atas.",
+      "datasetStep": 4,
+      "illustrationId": "ardhakati-chakrasana-step-4",
+      "cameraView": "front",
+      "holdMs": 5000,
+      "features": [
+        {
+          "id": "required-left-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Kembali tegak dan angkat lengan sisi lainnya lurus ke atas.",
+          "feedbackAbove": "Sesuaikan posisi. Kembali tegak dan angkat lengan sisi lainnya lurus ke atas."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Kembali tegak dan angkat lengan sisi lainnya lurus ke atas.",
+          "feedbackAbove": "Sesuaikan posisi. Kembali tegak dan angkat lengan sisi lainnya lurus ke atas."
+        },
+        {
+          "id": "required-left-bend",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            11,
+            23
+          ],
+          "tolerance": 10.0,
+          "feedbackBelow": "Sesuaikan posisi. Kembali tegak dan angkat lengan sisi lainnya lurus ke atas.",
+          "feedbackAbove": "Sesuaikan posisi. Kembali tegak dan angkat lengan sisi lainnya lurus ke atas."
+        },
+        {
+          "id": "required-right-bend",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            12,
+            24
+          ],
+          "tolerance": 10.0,
+          "feedbackBelow": "Sesuaikan posisi. Kembali tegak dan angkat lengan sisi lainnya lurus ke atas.",
+          "feedbackAbove": "Sesuaikan posisi. Kembali tegak dan angkat lengan sisi lainnya lurus ke atas."
+        },
+        {
+          "id": "required-left-wrist-rise",
+          "type": "angleDegrees",
+          "landmarks": [
+            15,
+            11,
+            23
+          ],
+          "tolerance": 8.399999999999999,
+          "feedbackBelow": "Sesuaikan posisi. Kembali tegak dan angkat lengan sisi lainnya lurus ke atas.",
+          "feedbackAbove": "Sesuaikan posisi. Kembali tegak dan angkat lengan sisi lainnya lurus ke atas."
+        },
+        {
+          "id": "required-right-wrist-rise",
+          "type": "angleDegrees",
+          "landmarks": [
+            16,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Kembali tegak dan angkat lengan sisi lainnya lurus ke atas.",
+          "feedbackAbove": "Sesuaikan posisi. Kembali tegak dan angkat lengan sisi lainnya lurus ke atas."
+        },
+        {
+          "id": "ankle-spacing",
+          "type": "distanceRatio",
+          "landmarks": [
+            27,
+            28
+          ],
+          "scaleLandmarks": [
+            23,
+            24
+          ],
+          "tolerance": 0.16799999999999998,
+          "feedbackBelow": "Beri sedikit jarak pada kedua kaki sesuai posisi tahap ini.",
+          "feedbackAbove": "Dekatkan kedua kaki sesuai posisi tahap ini."
+        }
+      ],
+      "templates": [
+        [
+          175.97,
+          23.0864,
+          65.5442,
+          106.146,
+          176.2749,
+          20.4992,
+          0.7271
+        ],
+        [
+          169.4032,
+          23.4686,
+          59.8967,
+          112.8431,
+          169.6914,
+          21.2913,
+          0.5802
+        ],
+        [
+          176.106,
+          28.1384,
+          64.2962,
+          106.4368,
+          173.2842,
+          27.5601,
+          0.7597
+        ],
+        [
+          168.9927,
+          22.1374,
+          66.9146,
+          104.1276,
+          174.3337,
+          19.4609,
+          0.8292
+        ],
+        [
+          171.038,
+          24.319,
+          68.1206,
+          102.198,
+          175.2244,
+          18.7175,
+          0.7065
+        ],
+        [
+          177.8413,
+          23.351,
+          66.322,
+          105.4357,
+          176.0773,
+          22.7665,
+          0.8274
+        ],
+        [
+          171.1008,
+          20.6286,
+          67.0331,
+          104.5211,
+          177.8635,
+          19.3715,
+          0.752
+        ],
+        [
+          177.059,
+          26.2403,
+          63.9575,
+          107.1939,
+          174.9563,
+          22.9095,
+          0.682
+        ],
+        [
+          173.6656,
+          23.4558,
+          66.4571,
+          104.8414,
+          175.0065,
+          21.3439,
+          0.6772
+        ],
+        [
+          176.5957,
+          25.7875,
+          64.1753,
+          107.3156,
+          174.2449,
+          25.9265,
+          0.7137
+        ],
+        [
+          176.8053,
+          23.0394,
+          65.9614,
+          104.9775,
+          176.3264,
+          19.6654,
+          0.751
+        ]
+      ]
+    },
+    {
+      "id": "step-5",
+      "label": "Condong ke sisi lain",
+      "instruction": "Condongkan badan menjauhi lengan yang kini terangkat.",
+      "datasetStep": 5,
+      "illustrationId": "ardhakati-chakrasana-step-5",
+      "cameraView": "front-left",
+      "holdMs": 10000,
+      "features": [
+        {
+          "id": "required-left-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 6.6000000000000005,
+          "feedbackBelow": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang kini terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang kini terangkat."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang kini terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang kini terangkat."
+        },
+        {
+          "id": "required-left-bend",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            11,
+            23
+          ],
+          "tolerance": 10.0,
+          "feedbackBelow": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang kini terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang kini terangkat."
+        },
+        {
+          "id": "required-right-bend",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            12,
+            24
+          ],
+          "tolerance": 4.0,
+          "feedbackBelow": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang kini terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang kini terangkat."
+        },
+        {
+          "id": "required-left-wrist-rise",
+          "type": "angleDegrees",
+          "landmarks": [
+            15,
+            11,
+            23
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang kini terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang kini terangkat."
+        },
+        {
+          "id": "required-right-wrist-rise",
+          "type": "angleDegrees",
+          "landmarks": [
+            16,
+            12,
+            24
+          ],
+          "tolerance": 4.800000000000001,
+          "feedbackBelow": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang kini terangkat.",
+          "feedbackAbove": "Sesuaikan posisi. Condongkan badan menjauhi lengan yang kini terangkat."
+        },
+        {
+          "id": "left-elbow",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            13,
+            15
+          ],
+          "tolerance": 9.9,
+          "feedbackBelow": "Sesuaikan tekukan siku kiri sesuai instruksi tahap ini.",
+          "feedbackAbove": "Sesuaikan posisi siku kiri sesuai instruksi tahap ini."
+        },
+        {
+          "id": "left-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            23,
+            25
+          ],
+          "tolerance": 7.2,
+          "feedbackBelow": "Sesuaikan posisi panggul dan paha kiri sesuai instruksi tahap ini.",
+          "feedbackAbove": "Sesuaikan posisi panggul dan paha kiri sesuai instruksi tahap ini."
+        }
+      ],
+      "templates": [
+        [
+          144.3562,
+          24.8926,
+          54.1239,
+          120.6108,
+          131.0786,
+          29.754,
+          145.1119,
+          142.898
+        ],
+        [
+          145.1226,
+          19.3901,
+          57.0468,
+          114.5804,
+          136.1146,
+          19.7047,
+          144.7668,
+          139.5559
+        ],
+        [
+          137.8523,
+          26.5518,
+          50.8524,
+          125.3588,
+          128.8966,
+          32.8326,
+          153.2268,
+          128.8884
+        ],
+        [
+          145.6517,
+          31.9044,
+          51.6419,
+          124.0807,
+          130.7952,
+          38.2426,
+          146.7285,
+          142.0656
+        ],
+        [
+          140.5234,
+          23.6756,
+          59.9907,
+          113.9876,
+          132.8334,
+          23.5862,
+          148.982,
+          151.5701
+        ],
+        [
+          138.5499,
+          24.3769,
+          55.7957,
+          116.3908,
+          131.1288,
+          29.0069,
+          149.3028,
+          142.6213
+        ],
+        [
+          143.5905,
+          28.3611,
+          52.0679,
+          123.0333,
+          133.0693,
+          30.4241,
+          153.3367,
+          147.1441
+        ],
+        [
+          142.0016,
+          29.4726,
+          53.5304,
+          120.8093,
+          134.3329,
+          35.3665,
+          155.2786,
+          132.9299
+        ],
+        [
+          140.4026,
+          25.3758,
+          56.7095,
+          117.8396,
+          133.0954,
+          25.2609,
+          147.6949,
+          150.5022
+        ],
+        [
+          143.5259,
+          27.9243,
+          51.6263,
+          123.54,
+          132.1353,
+          33.1839,
+          148.8591,
+          141.3508
+        ],
+        [
+          141.9285,
+          22.8508,
+          55.6792,
+          117.7743,
+          130.5659,
+          27.0413,
+          143.4831,
+          138.3356
+        ],
+        [
+          142.4075,
+          23.5503,
+          53.7678,
+          120.3416,
+          131.3698,
+          26.6673,
+          145.6122,
+          141.8097
+        ]
+      ]
+    }
+  ]
+}

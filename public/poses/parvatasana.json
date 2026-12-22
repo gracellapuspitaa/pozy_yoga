@@ -1,0 +1,659 @@
+{
+  "schemaVersion": 1,
+  "asanaId": "parvatasana",
+  "name": "Parvatasana",
+  "cameraView": "left-side",
+  "minVisibility": 0.6,
+  "steps": [
+    {
+      "id": "step-1",
+      "label": "Kaki lurus",
+      "instruction": "Duduk tegak dengan kedua kaki lurus ke depan.",
+      "datasetStep": 1,
+      "illustrationId": "parvatasana-step-1",
+      "cameraView": "front-left",
+      "holdMs": 4000,
+      "features": [
+        {
+          "id": "required-left-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            23,
+            25,
+            27
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Duduk tegak dengan kedua kaki lurus ke depan.",
+          "feedbackAbove": "Sesuaikan posisi. Duduk tegak dengan kedua kaki lurus ke depan."
+        },
+        {
+          "id": "required-left-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            23,
+            25
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Duduk tegak dengan kedua kaki lurus ke depan.",
+          "feedbackAbove": "Sesuaikan posisi. Duduk tegak dengan kedua kaki lurus ke depan."
+        },
+        {
+          "id": "required-left-heel-seat",
+          "type": "distanceRatio",
+          "landmarks": [
+            23,
+            27
+          ],
+          "scaleLandmarks": [
+            11,
+            23
+          ],
+          "tolerance": 0.22,
+          "feedbackBelow": "Sesuaikan posisi. Duduk tegak dengan kedua kaki lurus ke depan.",
+          "feedbackAbove": "Sesuaikan posisi. Duduk tegak dengan kedua kaki lurus ke depan."
+        }
+      ],
+      "templates": [
+        [
+          164.2098,
+          96.0547,
+          1.64
+        ],
+        [
+          172.8045,
+          103.4359,
+          1.9965
+        ],
+        [
+          157.388,
+          103.4122,
+          1.8915
+        ],
+        [
+          174.5407,
+          96.0582,
+          1.7021
+        ],
+        [
+          159.5073,
+          104.5029,
+          1.5624
+        ],
+        [
+          156.0663,
+          91.4865,
+          1.6543
+        ],
+        [
+          163.6988,
+          105.801,
+          1.778
+        ],
+        [
+          171.3686,
+          102.9824,
+          1.8864
+        ],
+        [
+          160.2327,
+          93.3862,
+          1.6424
+        ],
+        [
+          174.9885,
+          100.8173,
+          1.8906
+        ],
+        [
+          160.5751,
+          93.3113,
+          1.6314
+        ]
+      ]
+    },
+    {
+      "id": "step-2",
+      "label": "Duduk di atas tumit",
+      "instruction": "Tekuk kedua lutut, duduk di atas tumit dan dekatkan tangan ke lutut.",
+      "datasetStep": 2,
+      "illustrationId": "parvatasana-step-2",
+      "cameraView": "left-side",
+      "holdMs": 5000,
+      "features": [
+        {
+          "id": "required-left-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            23,
+            25,
+            27
+          ],
+          "tolerance": 4.800000000000001,
+          "feedbackBelow": "Sesuaikan posisi. Tekuk kedua lutut, duduk di atas tumit dan dekatkan tangan ke lutut.",
+          "feedbackAbove": "Sesuaikan posisi. Tekuk kedua lutut, duduk di atas tumit dan dekatkan tangan ke lutut."
+        },
+        {
+          "id": "required-left-hip",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            23,
+            25
+          ],
+          "tolerance": 10.2,
+          "feedbackBelow": "Sesuaikan posisi. Tekuk kedua lutut, duduk di atas tumit dan dekatkan tangan ke lutut.",
+          "feedbackAbove": "Sesuaikan posisi. Tekuk kedua lutut, duduk di atas tumit dan dekatkan tangan ke lutut."
+        },
+        {
+          "id": "required-left-heel-seat",
+          "type": "distanceRatio",
+          "landmarks": [
+            23,
+            27
+          ],
+          "scaleLandmarks": [
+            11,
+            23
+          ],
+          "tolerance": 0.22,
+          "feedbackBelow": "Sesuaikan posisi. Tekuk kedua lutut, duduk di atas tumit dan dekatkan tangan ke lutut.",
+          "feedbackAbove": "Sesuaikan posisi. Tekuk kedua lutut, duduk di atas tumit dan dekatkan tangan ke lutut."
+        },
+        {
+          "id": "required-left-hand-knee",
+          "type": "distanceRatio",
+          "landmarks": [
+            15,
+            25
+          ],
+          "scaleLandmarks": [
+            11,
+            23
+          ],
+          "tolerance": 0.25,
+          "feedbackBelow": "Sesuaikan posisi. Tekuk kedua lutut, duduk di atas tumit dan dekatkan tangan ke lutut.",
+          "feedbackAbove": "Sesuaikan posisi. Tekuk kedua lutut, duduk di atas tumit dan dekatkan tangan ke lutut."
+        },
+        {
+          "id": "left-elbow",
+          "type": "angleDegrees",
+          "landmarks": [
+            11,
+            13,
+            15
+          ],
+          "tolerance": 18.0,
+          "feedbackBelow": "Sesuaikan tekukan siku kiri sesuai instruksi tahap ini.",
+          "feedbackAbove": "Sesuaikan posisi siku kiri sesuai instruksi tahap ini."
+        },
+        {
+          "id": "left-wrist-hip",
+          "type": "distanceRatio",
+          "landmarks": [
+            15,
+            23
+          ],
+          "scaleLandmarks": [
+            11,
+            23
+          ],
+          "tolerance": 0.24,
+          "feedbackBelow": "Sesuaikan posisi tangan kiri sesuai posisi tahap ini.",
+          "feedbackAbove": "Sesuaikan posisi tangan kiri sesuai posisi tahap ini."
+        },
+        {
+          "id": "left-body-extension",
+          "type": "distanceRatio",
+          "landmarks": [
+            11,
+            27
+          ],
+          "scaleLandmarks": [
+            11,
+            23
+          ],
+          "tolerance": 0.12,
+          "feedbackBelow": "Sesuaikan posisi badan dan kaki kiri sesuai posisi tahap ini.",
+          "feedbackAbove": "Sesuaikan posisi badan dan kaki kiri sesuai posisi tahap ini."
+        },
+        {
+          "id": "left-upper-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 7.2,
+          "feedbackBelow": "Sesuaikan posisi lengan kiri sesuai instruksi tahap ini.",
+          "feedbackAbove": "Sesuaikan posisi lengan kiri sesuai instruksi tahap ini."
+        }
+      ],
+      "templates": [
+        [
+          31.9242,
+          111.3628,
+          0.4826,
+          0.7393,
+          115.2524,
+          0.4766,
+          1.4428,
+          15.9839
+        ],
+        [
+          23.621,
+          112.8769,
+          0.3954,
+          0.7603,
+          115.3235,
+          0.4559,
+          1.3449,
+          18.6416
+        ],
+        [
+          36.0706,
+          103.1685,
+          0.5326,
+          0.6353,
+          107.0609,
+          0.4851,
+          1.5052,
+          20.1878
+        ],
+        [
+          31.4681,
+          118.1876,
+          0.4825,
+          0.7782,
+          119.7412,
+          0.4647,
+          1.4318,
+          16.5961
+        ],
+        [
+          29.9336,
+          104.6773,
+          0.4581,
+          0.6848,
+          114.557,
+          0.4755,
+          1.4225,
+          18.8807
+        ],
+        [
+          28.6719,
+          111.7682,
+          0.4511,
+          0.7095,
+          117.9296,
+          0.5165,
+          1.3487,
+          23.3745
+        ],
+        [
+          29.7133,
+          111.2789,
+          0.4665,
+          0.6902,
+          109.2311,
+          0.4649,
+          1.3835,
+          18.6304
+        ],
+        [
+          33.7287,
+          107.6108,
+          0.5439,
+          0.672,
+          113.9992,
+          0.4369,
+          1.511,
+          14.5541
+        ],
+        [
+          27.5832,
+          108.4214,
+          0.4523,
+          0.7221,
+          118.0231,
+          0.4712,
+          1.3887,
+          14.887
+        ],
+        [
+          35.4307,
+          112.4546,
+          0.5251,
+          0.6724,
+          112.6472,
+          0.4844,
+          1.4593,
+          20.5412
+        ],
+        [
+          31.5738,
+          107.8138,
+          0.4724,
+          0.6354,
+          109.0616,
+          0.5018,
+          1.4115,
+          18.9104
+        ],
+        [
+          30.7443,
+          104.0293,
+          0.4563,
+          0.6167,
+          112.006,
+          0.476,
+          1.3819,
+          17.9319
+        ]
+      ]
+    },
+    {
+      "id": "step-3",
+      "label": "Rentangkan lengan",
+      "instruction": "Tetap duduk di atas tumit dan rentangkan kedua lengan ke samping setinggi bahu.",
+      "datasetStep": 3,
+      "illustrationId": "parvatasana-step-3",
+      "cameraView": "back-right",
+      "holdMs": 6000,
+      "features": [
+        {
+          "id": "required-right-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            24,
+            26,
+            28
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Tetap duduk di atas tumit dan rentangkan kedua lengan ke samping setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Tetap duduk di atas tumit dan rentangkan kedua lengan ke samping setinggi bahu."
+        },
+        {
+          "id": "required-right-heel-seat",
+          "type": "distanceRatio",
+          "landmarks": [
+            24,
+            28
+          ],
+          "scaleLandmarks": [
+            12,
+            24
+          ],
+          "tolerance": 0.22,
+          "feedbackBelow": "Sesuaikan posisi. Tetap duduk di atas tumit dan rentangkan kedua lengan ke samping setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Tetap duduk di atas tumit dan rentangkan kedua lengan ke samping setinggi bahu."
+        },
+        {
+          "id": "required-left-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Tetap duduk di atas tumit dan rentangkan kedua lengan ke samping setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Tetap duduk di atas tumit dan rentangkan kedua lengan ke samping setinggi bahu."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Tetap duduk di atas tumit dan rentangkan kedua lengan ke samping setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Tetap duduk di atas tumit dan rentangkan kedua lengan ke samping setinggi bahu."
+        },
+        {
+          "id": "required-left-arm-side",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            12
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Tetap duduk di atas tumit dan rentangkan kedua lengan ke samping setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Tetap duduk di atas tumit dan rentangkan kedua lengan ke samping setinggi bahu."
+        },
+        {
+          "id": "required-right-arm-side",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            11
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Tetap duduk di atas tumit dan rentangkan kedua lengan ke samping setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Tetap duduk di atas tumit dan rentangkan kedua lengan ke samping setinggi bahu."
+        },
+        {
+          "id": "required-right-elbow",
+          "type": "angleDegrees",
+          "landmarks": [
+            12,
+            14,
+            16
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Tetap duduk di atas tumit dan rentangkan kedua lengan ke samping setinggi bahu.",
+          "feedbackAbove": "Sesuaikan posisi. Tetap duduk di atas tumit dan rentangkan kedua lengan ke samping setinggi bahu."
+        }
+      ],
+      "templates": [
+        [
+          118.3311,
+          1.7726,
+          92.7042,
+          70.4667,
+          154.9196,
+          156.6357,
+          159.2614
+        ],
+        [
+          147.5567,
+          1.7758,
+          99.0095,
+          69.3936,
+          158.7752,
+          164.1722,
+          159.3393
+        ],
+        [
+          92.5638,
+          1.5606,
+          85.2761,
+          72.1475,
+          151.5735,
+          158.2956,
+          158.4183
+        ],
+        [
+          138.8502,
+          1.7769,
+          92.4707,
+          71.1785,
+          163.1315,
+          145.4257,
+          158.7951
+        ],
+        [
+          113.051,
+          1.4598,
+          92.4426,
+          70.6261,
+          155.918,
+          156.3901,
+          159.4327
+        ],
+        [
+          97.968,
+          1.626,
+          90.3795,
+          58.5536,
+          158.4147,
+          145.0861,
+          153.3313
+        ],
+        [
+          130.3529,
+          1.9871,
+          92.8244,
+          58.9662,
+          158.0947,
+          144.2333,
+          155.7795
+        ],
+        [
+          129.4003,
+          1.8554,
+          102.7108,
+          62.7562,
+          170.0405,
+          140.9469,
+          155.5954
+        ],
+        [
+          102.5935,
+          1.5114,
+          86.7698,
+          70.9527,
+          151.6502,
+          159.6659,
+          160.8256
+        ]
+      ]
+    },
+    {
+      "id": "step-4",
+      "label": "Angkat lengan",
+      "instruction": "Tetap duduk di atas tumit, angkat kedua lengan dan dekatkan tangan di atas kepala.",
+      "datasetStep": 4,
+      "illustrationId": "parvatasana-step-4",
+      "cameraView": "left-side",
+      "holdMs": 15000,
+      "features": [
+        {
+          "id": "required-left-knee",
+          "type": "angleDegrees",
+          "landmarks": [
+            23,
+            25,
+            27
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Tetap duduk di atas tumit, angkat kedua lengan dan dekatkan tangan di atas kepala.",
+          "feedbackAbove": "Sesuaikan posisi. Tetap duduk di atas tumit, angkat kedua lengan dan dekatkan tangan di atas kepala."
+        },
+        {
+          "id": "required-left-heel-seat",
+          "type": "distanceRatio",
+          "landmarks": [
+            23,
+            27
+          ],
+          "scaleLandmarks": [
+            11,
+            23
+          ],
+          "tolerance": 0.22,
+          "feedbackBelow": "Sesuaikan posisi. Tetap duduk di atas tumit, angkat kedua lengan dan dekatkan tangan di atas kepala.",
+          "feedbackAbove": "Sesuaikan posisi. Tetap duduk di atas tumit, angkat kedua lengan dan dekatkan tangan di atas kepala."
+        },
+        {
+          "id": "required-left-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            13,
+            11,
+            23
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Tetap duduk di atas tumit, angkat kedua lengan dan dekatkan tangan di atas kepala.",
+          "feedbackAbove": "Sesuaikan posisi. Tetap duduk di atas tumit, angkat kedua lengan dan dekatkan tangan di atas kepala."
+        },
+        {
+          "id": "required-right-arm",
+          "type": "angleDegrees",
+          "landmarks": [
+            14,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Tetap duduk di atas tumit, angkat kedua lengan dan dekatkan tangan di atas kepala.",
+          "feedbackAbove": "Sesuaikan posisi. Tetap duduk di atas tumit, angkat kedua lengan dan dekatkan tangan di atas kepala."
+        },
+        {
+          "id": "required-left-wrist-rise",
+          "type": "angleDegrees",
+          "landmarks": [
+            15,
+            11,
+            23
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Tetap duduk di atas tumit, angkat kedua lengan dan dekatkan tangan di atas kepala.",
+          "feedbackAbove": "Sesuaikan posisi. Tetap duduk di atas tumit, angkat kedua lengan dan dekatkan tangan di atas kepala."
+        },
+        {
+          "id": "required-right-wrist-rise",
+          "type": "angleDegrees",
+          "landmarks": [
+            16,
+            12,
+            24
+          ],
+          "tolerance": 12.0,
+          "feedbackBelow": "Sesuaikan posisi. Tetap duduk di atas tumit, angkat kedua lengan dan dekatkan tangan di atas kepala.",
+          "feedbackAbove": "Sesuaikan posisi. Tetap duduk di atas tumit, angkat kedua lengan dan dekatkan tangan di atas kepala."
+        },
+        {
+          "id": "required-left-hand-gap",
+          "type": "distanceRatio",
+          "landmarks": [
+            15,
+            16
+          ],
+          "scaleLandmarks": [
+            11,
+            12
+          ],
+          "tolerance": 0.2,
+          "feedbackBelow": "Sesuaikan posisi. Tetap duduk di atas tumit, angkat kedua lengan dan dekatkan tangan di atas kepala.",
+          "feedbackAbove": "Sesuaikan posisi. Tetap duduk di atas tumit, angkat kedua lengan dan dekatkan tangan di atas kepala."
+        }
+      ],
+      "templates": [
+        [
+          36.7191,
+          0.2958,
+          154.8277,
+          145.7753,
+          164.0601,
+          157.4901,
+          1.3568
+        ],
+        [
+          57.4673,
+          0.5164,
+          136.7306,
+          135.8857,
+          144.1798,
+          149.6553,
+          1.253
+        ]
+      ]
+    }
+  ]
+}
